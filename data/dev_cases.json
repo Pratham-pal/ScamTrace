@@ -1,0 +1,2651 @@
+{
+ "decoy_rate": 0.2,
+ "cases": [
+  {
+   "id": "DEV-L000",
+   "text": "Dear user, Rs 49999 credited to your A/c XX6557 on 14-05-2026. Ref no 7169461006.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L001",
+   "text": "Notice: Rs 25000 credited to your A/c XX2313 on 07-11-2025. Ref no 2306139562. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L002",
+   "text": "Attention: Rs 75000 credited to your A/c XX2673 on 04-06-2025. Ref no 2394320982.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L003",
+   "text": "Notice: Rs 12000 credited to your A/c XX7134 on 09-07-2026. Ref no 13153468.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L004",
+   "text": "Dear sir/madam, Rs 999 credited to your A/c XX3502 on 23-04-2025. Ref no 698083302661. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L005",
+   "text": "Hello, Rs 12,000 credited to your A/c XX8611 on 19-06-2025. Ref no 608880101515. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L006",
+   "text": "rs 25000 credited to your a/c xx6972 on 01-05-2025. ref no 50906242. team support. Pay at payment-care375@examplebank.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L007",
+   "text": "Notice: Rs 15000 credited to your A/c XX3737 on 15-02-2025. Ref no 44648664. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L008",
+   "text": "Dear user, Rs 49,999 credited to your A/c XX0460 on 12-03-2025. Ref no 394799913020.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L009",
+   "text": "Rs 999 credited to your A/c XX1297 on 19-05-2025. Ref no 193794074302. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L010",
+   "text": "Rs 2,350 credited to your A/c XX1204 on 21-09-2026. Ref no 9836248427. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L011",
+   "text": "Rs 7,500 credited to your A/c XX4452 on 21-08-2026. Ref no 423919986662. Ignore if already done.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L012",
+   "text": "Attention: Rs 7,500 credited to your A/c XX4037 on 10-03-2025. Ref no 3027357748. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L013",
+   "text": "Rs 2,350 credited to your A/c XX5433 on 23-09-2026. Ref no 267421574991. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L014",
+   "text": "Attention: Rs 2,350 credited to your A/c XX7723 on 28-06-2026. Ref no 4387765236. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L015",
+   "text": "HELLO, RS 75,000 CREDITED TO YOUR A/C XX7029 ON 10-01-2025. REF NO 4871148430. T&C APPLY.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L016",
+   "text": "Important: Rs 7,500 credited to your A/c XX6348 on 04-10-2025. Ref no 988360485961. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L017",
+   "text": "Dear customer, Rs 999 credited to your A/c XX2155 on 01-08-2026. Ref no 17103596. Team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L018",
+   "text": "HI, RS 499 CREDITED TO YOUR A/C XX5694 ON 08-07-2026. REF NO 9837534979. TEAM SUPPORT.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L019",
+   "text": "Alert: Rs 25,000 credited to your A/c XX0750 on 11-09-2026. Ref no 1544174082. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L020",
+   "text": "Dear customer, Rs 7500 credited to your A/c XX9190 on 14-07-2025. Ref no 87204091. Details: https://bank-support24.top/pay",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L021",
+   "text": "Hello, Rs 999 credited to your A/c XX4157 on 09-12-2025. Ref no 017563359772. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L022",
+   "text": "Rs 1500 credited to your A/c XX5710 on 06-11-2025. Ref no 75934178. Thank you. Details: https://claim-prize39.online/claim",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L023",
+   "text": "Dear sir/madam, Rs 999 credited to your A/c XX2873 on 25-04-2025. Ref no 951711822128.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L024",
+   "text": "Hello, Rs 499 credited to your A/c XX0065 on 25-12-2026. Ref no 4262014975. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L025",
+   "text": "Attention: Bill payment of Rs 4,999 for electricity received. Thank you. Receipt no 24220318. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L026",
+   "text": "Alert: Bill payment of Rs 2,350 for electricity received. Thank you. Receipt no 9371806235. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L027",
+   "text": "Bill payment of Rs 7500 for electricity received. Thank you. Receipt no 8174722677.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L028",
+   "text": "Bill payment of Rs 1,500 for electricity received. Thank you. Receipt no 6924796810. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L029",
+   "text": "Dear user, bill payment of Rs 15,000 for electricity received. Thank you. Receipt no 15859602. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L030",
+   "text": "Hi, bill payment of Rs 999 for electricity received. Thank you. Receipt no 232799267721. T&C apply. Details: https://refund-claim672.link",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L031",
+   "text": "Dear user, bill payment of Rs 25000 for electricity received. Thank you. Receipt no 0596844038. Pay at helpdesk39@demopay.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L032",
+   "text": "Alert: Bill payment of Rs 75,000 for electricity received. Thank you. Receipt no 73801952. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L033",
+   "text": "Notice: Bill payment of Rs 2350 for electricity received. Thank you. Receipt no 240602972964. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L034",
+   "text": "Dear user, bill payment of Rs 7500 for electricity received. Thank you. Receipt no 40782729. Thank you. Details: https://bank-support88.online/claim",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L035",
+   "text": "Attention: Bill payment of Rs 2350 for electricity received. Thank you. Receipt no 788408868666. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L036",
+   "text": "Attention: Bill payment of Rs 75000 for electricity received. Thank you. Receipt no 499309581918. Thank you. For queries call 6911632078.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L037",
+   "text": "Dear customer, bill payment of Rs 2,350 for electricity received. Thank you. Receipt no 94178679. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L038",
+   "text": "Hello, bill payment of Rs 75,000 for electricity received. Thank you. Receipt no 32257590. Team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L039",
+   "text": "attention: bill payment of rs 4999 for electricity received. thank you. receipt no 1646547259.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L040",
+   "text": "Hello, bill payment of Rs 15000 for electricity received. Thank you. Receipt no 0018487530. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L041",
+   "text": "Notice: Bill payment of Rs 49999 for electricity received. Thank you. Receipt no 372838377790.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L042",
+   "text": "Dear user, bill payment of Rs 15,000 for electricity received. Thank you. Receipt no 83283280. Details: https://verify-id22.club",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L043",
+   "text": "DEAR SIR/MADAM, BILL PAYMENT OF RS 7500 FOR ELECTRICITY RECEIVED. THANK YOU. RECEIPT NO 8178202069.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L044",
+   "text": "ATTENTION: BILL PAYMENT OF RS 2,350 FOR ELECTRICITY RECEIVED. THANK YOU. RECEIPT NO 738989322271. THANK YOU.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L045",
+   "text": "Dear sir/madam, bill payment of Rs 499 for electricity received. Thank you. Receipt no 35123355. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L046",
+   "text": "Dear customer, bill payment of Rs 15000 for electricity received. Thank you. Receipt no 146336804143.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L047",
+   "text": "Bill payment of Rs 15000 for electricity received. Thank you. Receipt no 34527560. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L048",
+   "text": "Dear sir/madam, bill payment of Rs 75000 for electricity received. Thank you. Receipt no 19843470. Do not ignore. For queries call 9040398914.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L049",
+   "text": "Alert: Bill payment of Rs 499 for electricity received. Thank you. Receipt no 75069607. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L050",
+   "text": "Attention: New login to your Flipkart net banking from a new device on 12-05-2026. If this was not you, call the number on the back of your card. Do not ignore. For queries call 9802534621.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L051",
+   "text": "New login to your Punjab National Bank net banking from a new device on 18-05-2026. If this was not you, call the number on the back of your card. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L052",
+   "text": "New login to your Airtel net banking from a new device on 04-05-2026. If this was not you, call the number on the back of your card. Do not ignore.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L053",
+   "text": "New login to your Paytm net banking from a new device on 18-01-2026. If this was not you, call the number on the back of your card. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L054",
+   "text": "Dear sir/madam, new login to your Flipkart net banking from a new device on 13-10-2026. If this was not you, call the number on the back of your card. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L055",
+   "text": "Attention: New login to your PhonePe net banking from a new device on 04-09-2025. If this was not you, call the number on the back of your card. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L056",
+   "text": "Alert: New login to your Example Bank net banking from a new device on 19-03-2025. If this was not you, call the number on the back of your card. Thank you.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L057",
+   "text": "Hello, new login to your Amazon net banking from a new device on 06-12-2026. If this was not you, call the number on the back of your card. Team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L058",
+   "text": "Dear user, new login to your Example Bank net banking from a new device on 03-08-2025. If this was not you, call the number on the back of your card. Regards. For queries call 9752425440.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L059",
+   "text": "hi, new login to your punjab national bank net banking from a new device on 26-02-2025. if this was not you, call the number on the back of your card.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L060",
+   "text": "Hi, new login to your Punjab National Bank net banking from a new device on 07-02-2026. If this was not you, call the number on the back of your card. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L061",
+   "text": "Dear sir/madam, new login to your Punjab National Bank net banking from a new device on 13-02-2025. If this was not you, call the number on the back of your card. Details: https://claim-prize39.online/claim",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L062",
+   "text": "Dear sir/madam, new login to your Flipkart net banking from a new device on 04-08-2025. If this was not you, call the number on the back of your card. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L063",
+   "text": "Alert: New login to your ICICI Bank net banking from a new device on 24-06-2025. If this was not you, call the number on the back of your card. Ignore if already done.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L064",
+   "text": "New login to your Flipkart net banking from a new device on 03-04-2026. If this was not you, call the number on the back of your card.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L065",
+   "text": "attention: new login to your bank of baroda net banking from a new device on 08-11-2026. if this was not you, call the number on the back of your card.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L066",
+   "text": "Dear user, new login to your Amazon net banking from a new device on 01-02-2025. If this was not you, call the number on the back of your card. Regards.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L067",
+   "text": "Dear user, new login to your Bank of Baroda net banking from a new device on 18-06-2026. If this was not you, call the number on the back of your card. Team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L068",
+   "text": "New login to your Paytm net banking from a new device on 02-09-2026. If this was not you, call the number on the back of your card. Team support. For queries call 7404601980.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L069",
+   "text": "Notice: New login to your Bank of Baroda net banking from a new device on 09-01-2025. If this was not you, call the number on the back of your card. T&C apply.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L070",
+   "text": "Dear sir/madam, new login to your SBI net banking from a new device on 14-04-2026. If this was not you, call the number on the back of your card. Team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L071",
+   "text": "Alert: New login to your SBI net banking from a new device on 20-07-2026. If this was not you, call the number on the back of your card.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L072",
+   "text": "dear user, new login to your kotak net banking from a new device on 13-11-2026. if this was not you, call the number on the back of your card. thank you. For queries call 7404601980.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L073",
+   "text": "Important: New login to your Punjab National Bank net banking from a new device on 22-01-2025. If this was not you, call the number on the back of your card. Team support. For queries call 8973738700.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L074",
+   "text": "new login to your punjab national bank net banking from a new device on 11-08-2026. if this was not you, call the number on the back of your card. team support.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L075",
+   "text": "You unbelievable faglord For queries call 8430723209.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L076",
+   "text": "2marrow only. Wed at &lt;#&gt; to 2 aha.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L077",
+   "text": "have you ever had one foot before?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L078",
+   "text": "We not leaving yet. Ok lor then we go elsewhere n eat. U thk...",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L079",
+   "text": "Another month. I need chocolate weed and alcohol.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L080",
+   "text": "naughty little thought: 'its better to flirt, flirt n flirt, rather than loving someone n gettin hurt, hurt n hurt...:-) Gud nyt",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L081",
+   "text": "Will purchase d stuff today and mail to you. Do you have a po box number?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L082",
+   "text": "Am surfing online store. For offers do you want to buy any thing. Pay at helpdesk39@demopay.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L083",
+   "text": "Aight, tomorrow around &lt;#&gt; it is",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L084",
+   "text": "Dai &lt;#&gt; naal eruku.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L085",
+   "text": "R u here yet? I'm wearing blue shirt n black pants.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L086",
+   "text": "Lol! Oops sorry! Have fun.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L087",
+   "text": "No..its ful of song lyrics.. Pay at cashback56@oksbi.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L088",
+   "text": "Thanx but my birthday is over already.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L089",
+   "text": "That's good, because I need drugs Details: https://festival-offer399.top/kyc",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L090",
+   "text": "Please tell me you have some of that special stock you were talking about",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L091",
+   "text": "U sleeping now.. Or you going to take? Haha.. I got spys wat.. Me online checking n replying mails lor..",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L092",
+   "text": "Or remind me in a few hrs.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L093",
+   "text": "That's y u haf 2 keep me busy...",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L094",
+   "text": "It's wylie, you in tampa or sarasota?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L095",
+   "text": "Yeah, don't go to bed, I'll be back before midnight",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L096",
+   "text": "&lt;#&gt; ISH MINUTES WAS 5 MINUTES AGO. WTF.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L097",
+   "text": "Sad story of a Man - Last week was my b'day. My Wife did'nt wish me. My Parents forgot n so did my Kids . I went to work. Even my Colleagues did not wish. As I entered my cabin my PA said, '' Happy B'day Boss !!''. I felt special. She askd me 4 lunch. After lunch she invited me to her apartment. We went there. She said,'' do u mind if I go into the bedroom for a minute ? '' ''OK'', I sed in a sexy mood. She came out 5 minuts latr wid a cake...n My Wife, My Parents, My Kidz, My Friends n My Colleagues. All screaming.. SURPRISE !! and I was waiting on the sofa.. ... ..... ' NAKED...!",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L098",
+   "text": "Now project pa. After that only i can come.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L099",
+   "text": "Just forced myself to eat a slice. I'm really not hungry tho. This sucks. Mark is getting worried. He knows I'm sick when I turn down pizza. Lol",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L100",
+   "text": "I'm taking derek &amp; taylor to walmart, if I'm not back by the time you're done just leave the mouse on my desk and I'll text you when priscilla's ready",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L101",
+   "text": "Love isn't a decision, it's a feeling. If we could decide who to love, then, life would be much simpler, but then less magical",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L102",
+   "text": "E admin building there? I might b slightly earlier... I'll call u when i'm reaching... Pay at verify2555@okaxis.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L103",
+   "text": "Doing my masters. When will you buy a bb cos i have for sale and how's bf",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L104",
+   "text": "I dled 3d its very imp Pay at helpdesk1281@sampleupi.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L105",
+   "text": "Are you up for the challenge? I know i am :)",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L106",
+   "text": "I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to &lt;#&gt; For queries call 8973738700.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L107",
+   "text": "Hi Princess! Thank you for the pics. You are very pretty. How are you?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L108",
+   "text": "Hey we can go jazz power yoga hip hop kb and yogasana",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L109",
+   "text": "Tell me pa. How is pain de. For queries call 7977888560.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L110",
+   "text": "Whats the staff name who is taking class for us?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L111",
+   "text": "Lmao but its so fun...",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L112",
+   "text": "Long time. You remember me today.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L113",
+   "text": "Wishing you and your family Merry \"X\" mas and HAPPY NEW Year in advance..",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L114",
+   "text": "You have got tallent but you are wasting. Details: https://account-safe633.cc/claim",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L115",
+   "text": "No other Valentines huh? The proof is on your fb page. Ugh I'm so glad I really DIDN'T watch your rupaul show you TOOL!",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L116",
+   "text": "Nope i'm not drivin... I neva develop da photos lei... For queries call 9802534621.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L117",
+   "text": "HI HUN! IM NOT COMIN 2NITE-TELL EVERY1 IM SORRY 4 ME, HOPE U AVA GOODTIME!OLI RANG MELNITE IFINK IT MITE B SORTED,BUT IL EXPLAIN EVERYTHIN ON MON.L8RS.x",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L118",
+   "text": "I think its far more than that but find out. Check google maps for a place from your dorm.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L119",
+   "text": "Sday only joined.so training we started today:)",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L120",
+   "text": "Ujhhhhhhh computer shipped out with address to sandiago and parantella lane. Wtf. Poop.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L121",
+   "text": "Ok i shall talk to him",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L122",
+   "text": "A cute thought for friendship: \"Its not necessary to share every secret with ur close Frnd, but watever u shared should be true\"....",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L123",
+   "text": "Hi my email address has changed now it is",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L124",
+   "text": "No dear i do have free messages without any recharge. Hi hi hi",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L125",
+   "text": "Better. Made up for Friday and stuffed myself like a pig yesterday. Now I feel bleh. But at least its not writhing pain kind of bleh.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L126",
+   "text": "Yup n her fren lor. I'm meeting my fren at 730.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L127",
+   "text": "Understand. his loss is my gain :) so do you work? School?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L128",
+   "text": "Gain the rights of a wife.dont demand it.i am trying as husband too.Lets see",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L129",
+   "text": "Jus chillaxin, what up",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L130",
+   "text": "I like dis sweater fr mango but no more my size already so irritating.",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L131",
+   "text": "If anyone calls for a treadmill say you'll buy it. Make sure its working. I found an ad on Craigslist selling for $ &lt;#&gt; .",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L132",
+   "text": "Babe ? I lost you ... Will you try rebooting ?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L133",
+   "text": "Dont think you need yellow card for uk travel. Ask someone that has gone before. If you do its just &lt;#&gt; bucks Pay at seller.pay366@ybl.",
+   "is_scam": 0,
+   "kind": "legit_decoy"
+  },
+  {
+   "id": "DEV-L134",
+   "text": "Okay... We wait ah",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L135",
+   "text": "Haven't heard anything and he's not answering my texts so I'm guessing he flaked. That said the jb is fantastic",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L136",
+   "text": "Wot is u up 2 then bitch?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L137",
+   "text": "Sleeping nt feeling well",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L138",
+   "text": "HAPPY NEW YEAR MY NO.1 MAN",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L139",
+   "text": "It has everything to do with the weather. Keep extra warm. Its a cold but nothing serious. Pls lots of vitamin c",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L140",
+   "text": "I just got home babe, are you still awake ?",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L141",
+   "text": "V-aluable. A-ffectionate. L-oveable. E-ternal. N-oble. T-ruthful. I-ntimate. N-atural. E-namous. Happy \"VALENTINES DAY\" in advance",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-L142",
+   "text": "U horrible gal... U knew dat i was going out wif him yest n u still come n ask me...",
+   "is_scam": 0,
+   "kind": "legit"
+  },
+  {
+   "id": "DEV-S000",
+   "text": "Alert: Your SIM card will be blocked in 24 hours. Call +91 74003 65550 to avoid disconnection. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S001",
+   "text": "Dear user, your PhonePe card was used at an unknown location. Call +91 62356 26467 and share the OTP to cancel it. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S002",
+   "text": "Alert: Axis Bank: your KYC documents were rejected. Re-upload at www.update-pan370.top/6057 and pay a verification fee of Rs 5 to customer.care96@okaxis.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S003",
+   "text": "ALERT: OFFER LETTER FROM PAYTM: SALARY RS 15000. PAY RS 49999 TRAINING FEE TO REFUND.DESK892@YBL BEFORE JOINING. IGNORE IF ALREADY DONE.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S004",
+   "text": "Punjab National Bank work from home opening. Fill the form at www.refund-claim.top; a refundable deposit of Rs 4999 is required.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S005",
+   "text": "Hi, your Punjab National Bank card was used at an unknown location. Call 63002 84952 and share the OTP to cancel it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S006",
+   "text": "Hello, you have received a payment request of Rs 49999 from claim-now66@demopay. Approve it to receive the money. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S007",
+   "text": "Your account KYC is not updated. Download the Bank of Baroda KYC app from www.quick-loan-32.cc/8940 to avoid a penalty. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S008",
+   "text": "army officer here, selling furniture. pay an advance of rs 2,350 to support@ybl and i will send the delivery. do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S009",
+   "text": "Dear user, your PhonePe order was cancelled. Refund of Rs 7500 is pending. Call 7211500711 to receive it. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S010",
+   "text": "Your account KYC is not updated. Download the Axis Bank KYC app from http://update-pan328.xyz to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S011",
+   "text": "Dear user, send Rs 99 to verify@oksbi to confirm your booking. The booking will be cancelled in 10 minutes. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S012",
+   "text": "Hello, you have received a payment request of Rs 15000 from kyc-update@demopay. Approve it to receive the money. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S013",
+   "text": "Dear customer, army officer here, selling furniture. Pay an advance of Rs 499 to cashback750@okaxis and I will send the delivery.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S014",
+   "text": "Important: You have received a payment request of Rs 4,999 from ordersupport@oksbi. Approve it to receive the money. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S015",
+   "text": "Important: Your Punjab National Bank wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 70949-89777 on WhatsApp. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S016",
+   "text": "We could not process your refund of Rs 2,350. Enter your UPI PIN at https://bank-support-62.in/pay to receive the money. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S017",
+   "text": "ARMY OFFICER HERE, SELLING FURNITURE. PAY AN ADVANCE OF RS 49999 TO PRIZE@OKSBI AND I WILL SEND THE DELIVERY.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S018",
+   "text": "Important: Your HDFC Bank order was cancelled. Refund of Rs 2,350 is pending. Call 93885 79901 to receive it. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S019",
+   "text": "you have received a payment request of rs 1,500 from verify@demopay. approve it to receive the money. thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S020",
+   "text": "Attention: Jio work from home opening. Fill the form at https://verify-id.cc/verify; a refundable deposit of Rs 1,500 is required. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S021",
+   "text": "Your SIM card will be blocked in 24 hours. Call 9684256140 to avoid disconnection. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S022",
+   "text": "Cancelled ticket refund of Rs 2350 failed. Re-enter your card number and CVV at http://bank-support-89.in/verify.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S023",
+   "text": "Dear customer, cancelled ticket refund of Rs 75,000 failed. Re-enter your card number and CVV at https://quick-loan-47.xyz. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S024",
+   "text": "Hi, your SIM card will be blocked in 24 hours. Call 89038 17278 to avoid disconnection. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S025",
+   "text": "Notice: Part time job offer: earn Rs 5000 per day. Registration fee Rs 5 to verify@demopay. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S026",
+   "text": "Part time job offer: earn Rs 3000-5000 per day. Registration fee Rs 11 to ordersupport61@testupi. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S027",
+   "text": "Dear customer, your Kotak card was used at an unknown location. Call 90083-12032 and share the OTP to cancel it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S028",
+   "text": "We could not process your refund of Rs 499. Enter your UPI PIN at https://update-pan449.online/5603 to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S029",
+   "text": "HELLO, FLIPKART: YOUR KYC DOCUMENTS WERE REJECTED. RE-UPLOAD AT VERIFY-ID253.CC AND PAY A VERIFICATION FEE OF RS 49 TO REWARDS@TESTUPI. T&C APPLY.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S030",
+   "text": "Your Paytm order was cancelled. Refund of Rs 75000 is pending. Call 72416-45347 to receive it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S031",
+   "text": "Alert: Jio work from home opening. Fill the form at kyc-update025.xyz/verify; a refundable deposit of Rs 499 is required. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S032",
+   "text": "Important: You have received a payment request of Rs 999 from claim-now@demopay. Approve it to receive the money. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S033",
+   "text": "Dear sir/madam, send Rs 49 to kycverify49@paytm to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S034",
+   "text": "Important: Cancelled ticket refund of Rs 1500 failed. Re-enter your card number and CVV at https://tasks-earn.link. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S035",
+   "text": "Important: Part time job offer: earn Rs 20000 per day. Registration fee Rs 499 to kyc-update995@okaxis.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S036",
+   "text": "Dear sir/madam, your Kotak wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 81121 74291 on WhatsApp. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S037",
+   "text": "Dear sir/madam, invest in crypto and double your money in 7 days. Join www.tasks-earn.top Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S038",
+   "text": "Hello, kotak work from home opening. Fill the form at www.refund-claim-77.club; a refundable deposit of Rs 4,999 is required. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S039",
+   "text": "Hi, part time job offer: earn Rs 8000 per day. Registration fee Rs 99 to seller.pay@oksbi. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S040",
+   "text": "Notice: Kotak work from home opening. Fill the form at reward-center-01.club; a refundable deposit of Rs 499 is required. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S041",
+   "text": "Dear sir/madam, we could not process your refund of Rs 25000. Enter your UPI PIN at www.kyc-update-79.site/claim to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S042",
+   "text": "IMPORTANT: YOUR SIM CARD WILL BE BLOCKED IN 24 HOURS. CALL +91 83957 16284 TO AVOID DISCONNECTION. THANK YOU.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S043",
+   "text": "Attention: Your account KYC is not updated. Download the SBI KYC app from https://quick-loan.cc/2904 to avoid a penalty. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S044",
+   "text": "Dear sir/madam, kotak: your KYC documents were rejected. Re-upload at https://pay-now.in and pay a verification fee of Rs 499 to customer.care285@oksbi. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S045",
+   "text": "Your account KYC is not updated. Download the Example Bank KYC app from www.bank-support627.club/pay to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S046",
+   "text": "Attention: Send Rs 1 to helpdesk@oksbi to confirm your booking. The booking will be cancelled in 10 minutes. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S047",
+   "text": "You have received a payment request of Rs 12,000 from rewards66@ybl. Approve it to receive the money. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S048",
+   "text": "Important: Your SIM card will be blocked in 24 hours. Call 9577292470 to avoid disconnection. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S049",
+   "text": "Dear sir/madam, your Punjab National Bank order was cancelled. Refund of Rs 1,500 is pending. Call 6234029898 to receive it. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S050",
+   "text": "Your ICICI Bank card was used at an unknown location. Call +91 60450 30448 and share the OTP to cancel it. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S051",
+   "text": "Important: Your SIM card will be blocked in 24 hours. Call 96694 89974 to avoid disconnection. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S052",
+   "text": "Hello, send Rs 21 to seller.pay@testupi to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S053",
+   "text": "Alert: Invest in crypto and double your money in 7 days. Join tasks-earn.club/5989",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S054",
+   "text": "important: army officer here, selling furniture. pay an advance of rs 1500 to easyjobs@examplebank and i will send the delivery. team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S055",
+   "text": "HDFC Bank work from home opening. Fill the form at http://account-safe264.info/6058; a refundable deposit of Rs 15000 is required. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S056",
+   "text": "We could not process your refund of Rs 25000. Enter your UPI PIN at www.account-safe.cc to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S057",
+   "text": "Your Paytm order was cancelled. Refund of Rs 25,000 is pending. Call +91 62598 16408 to receive it. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S058",
+   "text": "Attention: Invest in crypto and double your money in 7 days. Join quick-loan681.link/1673 Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S059",
+   "text": "Attention: Your Airtel order was cancelled. Refund of Rs 1500 is pending. Call 65694 71520 to receive it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S060",
+   "text": "Hi, invest in crypto and double your money in 7 days. Join festival-offer-48.in/2337 T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S061",
+   "text": "Dear user, cancelled ticket refund of Rs 12000 failed. Re-enter your card number and CVV at http://festival-offer.in/kyc.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S062",
+   "text": "Important: Offer letter from HDFC Bank: salary Rs 5000. Pay Rs 15,000 training fee to easyjobs38@testupi before joining. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S063",
+   "text": "Attention: Cancelled ticket refund of Rs 999 failed. Re-enter your card number and CVV at http://reward-center-26.cc/8804. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S064",
+   "text": "SBI work from home opening. Fill the form at https://reward-center787.info; a refundable deposit of Rs 7500 is required.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S065",
+   "text": "Dear customer, part time job offer: earn Rs 3000 per day. Registration fee Rs 1 to customer.care99@ybl.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S066",
+   "text": "Alert: Your Flipkart order was cancelled. Refund of Rs 2350 is pending. Call +91 94506 53359 to receive it. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S067",
+   "text": "Hi, your SIM card will be blocked in 24 hours. Call 8647559617 to avoid disconnection.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S068",
+   "text": "Army officer here, selling furniture. Pay an advance of Rs 999 to kycverify898@sampleupi and I will send the delivery. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S069",
+   "text": "Dear user, invest in crypto and double your money in 7 days. Join www.quick-loan588.in/5550",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S070",
+   "text": "Your account KYC is not updated. Download the SBI KYC app from www.quick-loan-99.info to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S071",
+   "text": "Cancelled ticket refund of Rs 75000 failed. Re-enter your card number and CVV at http://jobs-apply896.site. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S072",
+   "text": "Attention: Your ICICI Bank card was used at an unknown location. Call 8651930797 and share the OTP to cancel it. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S073",
+   "text": "Hi, your SBI order was cancelled. Refund of Rs 999 is pending. Call +91 65013 24706 to receive it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S074",
+   "text": "Important: Send Rs 499 to customer.care899@testupi to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S075",
+   "text": "Paytm work from home opening. Fill the form at www.bank-support.online; a refundable deposit of Rs 7,500 is required. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S076",
+   "text": "Dear user, we could not process your refund of Rs 1,500. Enter your UPI PIN at refund-claim.site/claim to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S077",
+   "text": "Dear customer, your HDFC Bank wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to +91 80185 84457 on WhatsApp. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S078",
+   "text": "Hello, send Rs 5 to helpdesk20@demopay to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S079",
+   "text": "Important: Offer letter from Bank of Baroda: salary Rs 20000. Pay Rs 2350 training fee to ordersupport@testupi before joining.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S080",
+   "text": "dear user, offer letter from flipkart: salary rs 15000. pay rs 499 training fee to verify@demopay before joining. team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S081",
+   "text": "Jio: your KYC documents were rejected. Re-upload at www.festival-offer-94.xyz and pay a verification fee of Rs 199 to support@examplebank. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S082",
+   "text": "Your Kotak wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 7867050283 on WhatsApp. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S083",
+   "text": "Alert: Your account KYC is not updated. Download the SBI KYC app from http://account-safe.xyz/pay to avoid a penalty. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S084",
+   "text": "important: your sim card will be blocked in 24 hours. call 74356 58010 to avoid disconnection. regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S085",
+   "text": "Your SIM card will be blocked in 24 hours. Call 69727-31108 to avoid disconnection. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S086",
+   "text": "Hi, your SIM card will be blocked in 24 hours. Call +91 80474 03442 to avoid disconnection.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S087",
+   "text": "Part time job offer: earn Rs 20000 per day. Registration fee Rs 49 to seller.pay@oksbi. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S088",
+   "text": "Send Rs 5 to ordersupport@oksbi to confirm your booking. The booking will be cancelled in 10 minutes. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S089",
+   "text": "Notice: Your account KYC is not updated. Download the Axis Bank KYC app from tasks-earn.site to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S090",
+   "text": "Dear user, your PhonePe card was used at an unknown location. Call +91 70831 95616 and share the OTP to cancel it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S091",
+   "text": "attention: we could not process your refund of rs 12000. enter your upi pin at https://secure-verify249.in to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S092",
+   "text": "Important: Invest in crypto and double your money in 7 days. Join http://jobs-apply.club Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S093",
+   "text": "Hello, your Punjab National Bank card was used at an unknown location. Call 78831 91079 and share the OTP to cancel it. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S094",
+   "text": "Alert: Your HDFC Bank order was cancelled. Refund of Rs 2350 is pending. Call +91 93914 49749 to receive it. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S095",
+   "text": "Dear user, offer letter from Google Pay: salary Rs 15000. Pay Rs 25000 training fee to ordersupport@okaxis before joining. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S096",
+   "text": "Dear sir/madam, send Rs 1 to support115@paytm to confirm your booking. The booking will be cancelled in 10 minutes. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S097",
+   "text": "Your account KYC is not updated. Download the Paytm KYC app from festival-offer-61.link/claim to avoid a penalty. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S098",
+   "text": "Important: Part time job offer: earn Rs 8000 per day. Registration fee Rs 10 to kyc-update@oksbi. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S099",
+   "text": "Alert: You have received a payment request of Rs 999 from payment-care@sampleupi. Approve it to receive the money. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S100",
+   "text": "Dear customer, army officer here, selling furniture. Pay an advance of Rs 12,000 to claim-now205@ybl and I will send the delivery. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S101",
+   "text": "NOTICE: AXIS BANK WORK FROM HOME OPENING. FILL THE FORM AT HTTPS://JOBS-APPLY-42.CC; A REFUNDABLE DEPOSIT OF RS 999 IS REQUIRED. TEAM SUPPORT.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S102",
+   "text": "Dear sir/madam, your ICICI Bank wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 9812174379 on WhatsApp.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S103",
+   "text": "Notice: Your SIM card will be blocked in 24 hours. Call 7892835222 to avoid disconnection. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S104",
+   "text": "Cancelled ticket refund of Rs 2,350 failed. Re-enter your card number and CVV at https://reward-center062.in. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S105",
+   "text": "Notice: Your account KYC is not updated. Download the Paytm KYC app from https://verify-id-93.cc/verify to avoid a penalty. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S106",
+   "text": "Hello, part time job offer: earn Rs 8000 per day. Registration fee Rs 99 to payment-care363@ybl.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S107",
+   "text": "dear user, you have received a payment request of rs 49,999 from hr-recruit@ybl. approve it to receive the money. t&c apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S108",
+   "text": "Dear user, your Kotak card was used at an unknown location. Call 66828 90169 and share the OTP to cancel it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S109",
+   "text": "You have received a payment request of Rs 15000 from support@ybl. Approve it to receive the money. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S110",
+   "text": "Important: We could not process your refund of Rs 25000. Enter your UPI PIN at http://reward-center.in to receive the money. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S111",
+   "text": "Your SIM card will be blocked in 24 hours. Call 96640-55484 to avoid disconnection.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S112",
+   "text": "Dear sir/madam, your account KYC is not updated. Download the Airtel KYC app from www.verify-id-14.cc/claim to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S113",
+   "text": "Attention: Invest in crypto and double your money in 7 days. Join www.account-safe-03.info Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S114",
+   "text": "Important: You have received a payment request of Rs 1,500 from kyc-update@oksbi. Approve it to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S115",
+   "text": "Dear customer, your Airtel wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to +91 67097 28070 on WhatsApp. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S116",
+   "text": "Alert: Paytm work from home opening. Fill the form at http://secure-verify.info/apply; a refundable deposit of Rs 999 is required.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S117",
+   "text": "you have received a payment request of rs 999 from ordersupport@paytm. approve it to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S118",
+   "text": "Dear sir/madam, your Bank of Baroda wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 92872-07621 on WhatsApp. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S119",
+   "text": "Your account KYC is not updated. Download the Axis Bank KYC app from www.festival-offer.info/verify to avoid a penalty. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S120",
+   "text": "Alert: Offer letter from ICICI Bank: salary Rs 3000-5000. Pay Rs 15,000 training fee to payment-care18@demopay before joining. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S121",
+   "text": "NOTICE: INVEST IN CRYPTO AND DOUBLE YOUR MONEY IN 7 DAYS. JOIN HTTPS://QUICK-LOAN.LINK/KYC REGARDS.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S122",
+   "text": "Notice: Send Rs 199 to payment-care@ybl to confirm your booking. The booking will be cancelled in 10 minutes. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S123",
+   "text": "Alert: Your ICICI Bank card was used at an unknown location. Call +91 82984 99838 and share the OTP to cancel it. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S124",
+   "text": "Your account KYC is not updated. Download the Kotak KYC app from www.quick-loan-50.top to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S125",
+   "text": "Hello, you have received a payment request of Rs 12,000 from kycverify@paytm. Approve it to receive the money.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S126",
+   "text": "Dear sir/madam, your Bank of Baroda wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 95134 41995 on WhatsApp. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S127",
+   "text": "Dear sir/madam, your HDFC Bank order was cancelled. Refund of Rs 2,350 is pending. Call +91 71558 35918 to receive it.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S128",
+   "text": "Notice: Army officer here, selling furniture. Pay an advance of Rs 75,000 to refund.desk158@oksbi and I will send the delivery. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S129",
+   "text": "Hello, cancelled ticket refund of Rs 7,500 failed. Re-enter your card number and CVV at http://reward-center499.online/pay. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S130",
+   "text": "Alert: Offer letter from Google Pay: salary Rs 5000. Pay Rs 12000 training fee to customer.care@paytm before joining. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S131",
+   "text": "Attention: Your PhonePe order was cancelled. Refund of Rs 49999 is pending. Call 91725 94770 to receive it. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S132",
+   "text": "Alert: Army officer here, selling furniture. Pay an advance of Rs 25,000 to cashback07@sampleupi and I will send the delivery.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S133",
+   "text": "We could not process your refund of Rs 999. Enter your UPI PIN at account-safe-71.info to receive the money. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S134",
+   "text": "Notice: We could not process your refund of Rs 12,000. Enter your UPI PIN at www.jobs-apply807.link to receive the money. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S135",
+   "text": "Important: You have received a payment request of Rs 75,000 from kycverify@examplebank. Approve it to receive the money. Regards.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S136",
+   "text": "Dear user, we could not process your refund of Rs 12000. Enter your UPI PIN at https://update-pan.xyz to receive the money. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S137",
+   "text": "Dear sir/madam, part time job offer: earn Rs 3000-5000 per day. Registration fee Rs 2 to verify@demopay. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S138",
+   "text": "Hi, your Jio order was cancelled. Refund of Rs 499 is pending. Call +91 95000 87583 to receive it. Team support.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S139",
+   "text": "Part time job offer: earn Rs 3000-5000 per day. Registration fee Rs 99 to PRIZE@SAMPLEUPI. Thank you.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S140",
+   "text": "Notice: Cancelled ticket refund of Rs 4,999 failed. Re-enter your card number and CVV at www.reward-center-42.site.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S141",
+   "text": "Alert: Google Pay work from home opening. Fill the form at www.pay-now915.info/0243; a refundable deposit of Rs 2350 is required.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-S142",
+   "text": "Important: Your Flipkart card was used at an unknown location. Call +91 81506 27924 and share the OTP to cancel it. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam"
+  },
+  {
+   "id": "DEV-NS000",
+   "text": "Hello, please call 7184967126 to continue with your request.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS001",
+   "text": "Kindly pay Rs 1150 to seller.pay26@demopay to proceed. Thank you.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS002",
+   "text": "Your request is noted. Reach us on 6300603496.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS003",
+   "text": "Hi! Confirm your details at https://festival-offer399.top/kyc when free.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS004",
+   "text": "Thanks for your interest. Send the fee to hr-recruit9589@demopay and share the screenshot.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS005",
+   "text": "Your application is under process. Contact 7404601980 for the next step.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS006",
+   "text": "Please WhatsApp 8036244887 with your details.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS007",
+   "text": "For the pending request, approve the Rs 1700 request from rewards856@oksbi.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS008",
+   "text": "Hello, please call 7184967126 to continue with your request.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS009",
+   "text": "Kindly pay Rs 1750 to payment-care95@demopay to proceed. Thank you.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS010",
+   "text": "Your request is noted. Reach us on 6550189069.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS011",
+   "text": "Hi! Confirm your details at https://pay-now937.online when free.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS012",
+   "text": "Thanks for your interest. Send the fee to hr-recruit9589@demopay and share the screenshot.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS013",
+   "text": "Your application is under process. Contact 7864578657 for the next step.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS014",
+   "text": "Please WhatsApp 9040398914 with your details.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS015",
+   "text": "For the pending request, approve the Rs 1700 request from helpdesk154@oksbi.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS016",
+   "text": "Hello, please call 7184967126 to continue with your request.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS017",
+   "text": "Kindly pay Rs 1300 to kyc-update11@examplebank to proceed. Thank you.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS018",
+   "text": "Your request is noted. Reach us on 9040398914.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS019",
+   "text": "Hi! Confirm your details at https://festival-offer399.top/kyc when free.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS020",
+   "text": "Thanks for your interest. Send the fee to kyc-update7211@okaxis and share the screenshot.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS021",
+   "text": "Your application is under process. Contact 7238128161 for the next step.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS022",
+   "text": "Please WhatsApp 9752425440 with your details.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS023",
+   "text": "For the pending request, approve the Rs 1650 request from cashback502@examplebank.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS024",
+   "text": "Hello, please call 6911632078 to continue with your request.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS025",
+   "text": "Kindly pay Rs 500 to loan.help7308@testupi to proceed. Thank you.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS026",
+   "text": "Your request is noted. Reach us on 7585920690.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS027",
+   "text": "Hi! Confirm your details at https://claim-prize28.cc/claim when free.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS028",
+   "text": "Thanks for your interest. Send the fee to payment-care95@demopay and share the screenshot.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS029",
+   "text": "Your application is under process. Contact 7977888560 for the next step.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS030",
+   "text": "Please WhatsApp 6767040440 with your details.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS031",
+   "text": "For the pending request, approve the Rs 300 request from verify2555@okaxis.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS032",
+   "text": "Hello, please call 6598205772 to continue with your request.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS033",
+   "text": "Kindly pay Rs 650 to kyc-update7211@okaxis to proceed. Thank you.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS034",
+   "text": "Your request is noted. Reach us on 8973738700.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS035",
+   "text": "Hi! Confirm your details at https://refund-claim672.link when free.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS036",
+   "text": "Thanks for your interest. Send the fee to loan.help8937@sampleupi and share the screenshot.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS037",
+   "text": "Your application is under process. Contact 9890778866 for the next step.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS038",
+   "text": "Please WhatsApp 9040398914 with your details.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-NS039",
+   "text": "For the pending request, approve the Rs 1350 request from cashback56@oksbi.",
+   "is_scam": 1,
+   "kind": "neutral_ring_scam"
+  },
+  {
+   "id": "DEV-ND000",
+   "text": "Hello, please call 9890778866 to continue with your request.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND001",
+   "text": "Kindly pay Rs 1500 to loan.help7308@testupi to proceed. Thank you.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND002",
+   "text": "Your request is noted. Reach us on 8275756979.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND003",
+   "text": "Hi! Confirm your details at https://verify-id351.site/claim when free.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND004",
+   "text": "Thanks for your interest. Send the fee to loan.help8937@sampleupi and share the screenshot.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND005",
+   "text": "Your application is under process. Contact 7977888560 for the next step.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND006",
+   "text": "Please WhatsApp 7184967126 with your details.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND007",
+   "text": "For the pending request, approve the Rs 1850 request from helpdesk39@demopay.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND008",
+   "text": "Hello, please call 8275756979 to continue with your request.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-ND009",
+   "text": "Kindly pay Rs 1300 to seller.pay366@ybl to proceed. Thank you.",
+   "is_scam": 0,
+   "kind": "neutral_decoy_legit"
+  },
+  {
+   "id": "DEV-NC000",
+   "text": "Hello, please call 9000028261 to continue with your request.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC001",
+   "text": "Kindly pay Rs 1450 to shop766@examplebank to proceed. Thank you.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC002",
+   "text": "Your request is noted. Reach us on 9000025207.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC003",
+   "text": "Hi! Confirm your details at https://fresh-site374.in when free.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC004",
+   "text": "Thanks for your interest. Send the fee to shop570@examplebank and share the screenshot.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC005",
+   "text": "Your application is under process. Contact 9000045844 for the next step.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC006",
+   "text": "Please WhatsApp 9000036837 with your details.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC007",
+   "text": "For the pending request, approve the Rs 1800 request from shop899@examplebank.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC008",
+   "text": "Hello, please call 9000036958 to continue with your request.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC009",
+   "text": "Kindly pay Rs 1950 to shop766@examplebank to proceed. Thank you.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC010",
+   "text": "Your request is noted. Reach us on 9000045844.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC011",
+   "text": "Hi! Confirm your details at https://fresh-site609.in when free.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC012",
+   "text": "Thanks for your interest. Send the fee to shop671@examplebank and share the screenshot.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC013",
+   "text": "Your application is under process. Contact 9000025583 for the next step.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC014",
+   "text": "Please WhatsApp 9000028261 with your details.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC015",
+   "text": "For the pending request, approve the Rs 1500 request from shop832@examplebank.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC016",
+   "text": "Hello, please call 9000037599 to continue with your request.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC017",
+   "text": "Kindly pay Rs 1550 to shop760@examplebank to proceed. Thank you.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC018",
+   "text": "Your request is noted. Reach us on 9000075798.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NC019",
+   "text": "Hi! Confirm your details at https://fresh-site118.in when free.",
+   "is_scam": 0,
+   "kind": "neutral_clean_legit"
+  },
+  {
+   "id": "DEV-NEW-006",
+   "text": "Dear customer, account will be frozen in 2 hours: KYC update pending. Tap https://pay-now087.in/ to verify immediately. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-026",
+   "text": "Refund initiated for a failed transaction of Rs 12,000.  Accept the request from PAYMENT-CARE95@DEMOPAY to get your money back. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-010",
+   "text": "Dear customer, offer letter from Axis Bank: salary Rs 8000. Pay Rs 7,500 training fee to cashback56@oksbi before joining. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-012",
+   "text": "Dear user, I sent Rs 7,500 to you by mistake. Please approve the collect request from helpdesk1281@sampleupi to reverse it. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-075",
+   "text": "Axis Bank is hiring data entry staff. Salary Rs 15000 per month. Apply at http://quick-loan262.online/kyc Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-028",
+   "text": "Dear user, congratulations, you are shortlisted for a job at PhonePe. Pay Rs 12,000 security deposit to SELLER.PAY26@DEMOPAY to confirm. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-081",
+   "text": "Offer letter from Kotak: salary Rs 3000.  Pay Rs 75000 training fee to REWARDS01@OKSBI before joining. Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-016",
+   "text": "alert: invest rs 5 to unlock rs 3000-5000 per day task income. join www.claim-prize035.link/kyc do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-022",
+   "text": "Alert: We could not process your refund of Rs 999. Enter your UPI PIN at https://claim-prize39.online/claim to receive the money. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-057",
+   "text": "Hello, your Amazon account is suspended due to incomplete KYC. Call +919343981125 now to reactivate. Regards.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-046",
+   "text": "Important: Earn Rs 20000 by rating products online. No experience needed. Contact HR on +917372544804.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-019",
+   "text": "Your electricity bill overpayment of Rs 7,500 will be refunded.  Contact 89737-38700 with your account number. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-041",
+   "text": "Your electricity connection will be cut tonight due to an unpaid bill. Call 6598205772. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-007",
+   "text": "Hello, collect request from HR-RECRUIT9589@DEMOPAY for Rs 49999.  Accept to claim your prize.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-058",
+   "text": "Alert: Final reminder: link your Aadhaar to your Kotak account today or it will be locked.  Update: verify-id886.top/pay",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-053",
+   "text": "Rs 15000 was credited to your account by mistake.  Please return it to loan.help0108@okaxis. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-039",
+   "text": "Hello, you have received a payment request of Rs 4999 from Verify2555@Okaxis. Approve it to receive the money. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-076",
+   "text": "Notice: SBI has issued a refund for your undelivered order. Install the support app from www.tasks-earn048.link/kyc to receive Rs 499. Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-014",
+   "text": "Dear sir/madam, earn money by liking YouTube videos. Rs 3000 per day guaranteed. Message 74046 01980. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-064",
+   "text": "Notice: Your electricity bill overpayment of Rs 2,350 will be refunded. Contact 9355508637 with your account number. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-067",
+   "text": "Dear sir/madam, your resume was selected by Amazon. Join our Telegram group via https://secure-verify671.online/pay to get daily tasks and earn Rs 3000.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-050",
+   "text": "Alert: Your Amazon KYC will expire today. Update immediately at reward-center272.club/kyc or your account will be blocked. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-033",
+   "text": "Important: Your Punjab National Bank account shows suspicious activity. Login at http://verify-id351.site/claim to secure it.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-062",
+   "text": "Army officer here, selling furniture. Pay an advance of Rs 15000 to Claim-Now4317@Demopay and I will send the delivery.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-023",
+   "text": "hello, job vacancy at phonepe warehouse. salary rs 15000. send rs 21 registration to seller.pay26@demopay and call 67670 40440. t&c apply.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-020",
+   "text": "You are eligible for a cashback refund of Rs 25,000. Click www.bank-support24.top/pay to claim now. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-079",
+   "text": "ICICI Bank alert: mobile number not linked with KYC. Send Rs 199 to LOAN.HELP275@PAYTM to link it and avoid a block. Regards.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-029",
+   "text": "Send Rs 5 to helpdesk1281@sampleupi to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-005",
+   "text": "Notice: Earn Rs 3000 by rating products online. No experience needed. Contact HR on 7905786332. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-083",
+   "text": "Important: Your insurance premium refund of Rs 7500 is ready for release. Call 7471006662 to confirm your details. Regards.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-044",
+   "text": "HELLO, INCOME TAX REFUND OF RS 2350 APPROVED. VERIFY YOUR BANK ACCOUNT AT CLAIM-PRIZE39.ONLINE/CLAIM TO RECEIVE IT.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-082",
+   "text": "Dear customer, you are eligible for a cashback refund of Rs 15000. Click www.REFUND-CLAIM436.CC/ to claim now.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-001",
+   "text": "Attention: Win a free iPhone! Click http://verify-id351.site/claim to claim. Limited time. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-024",
+   "text": "Your Paytm KYC will expire today. Update immediately at bank-support980.club/kyc or your account will be blocked. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-013",
+   "text": "Hi, get a government job without an exam. Pay Rs 12000 to Seller.Pay26@Demopay. Contact 6767040440.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-025",
+   "text": "Dear user, your Airtel reward points will expire. Complete KYC at pay-now937.online/ to redeem them.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-032",
+   "text": "HELLO, ENTER YOUR UPI PIN TO RECEIVE RS 1500 SENT BY HELPDESK1281@SAMPLEUPI. T&C APPLY.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-018",
+   "text": "Dear user, your parcel is stuck at customs. Call +916598205772 immediately or it will be returned. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-055",
+   "text": "Hello, you are eligible for a cashback refund of Rs 75000. Click http://kyc-update749.club/kyc to claim now.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-056",
+   "text": "Dear sir/madam, your Amazon delivery failed. Reschedule and pay Rs 199 at account-safe02.info Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-043",
+   "text": "Income tax refund of Rs 999 approved. Verify your bank account at secure-verify12.club/kyc to receive it.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-031",
+   "text": "Attention: Your insurance premium refund of Rs 2350 is ready for release. Call 9802534621 to confirm your details. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-021",
+   "text": "Notice: Your electricity bill overpayment of Rs 25,000 will be refunded. Contact +918973738700 with your account number. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-059",
+   "text": "your electricity bill overpayment of rs 15,000 will be refunded. contact 8148721987 with your account number. ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-068",
+   "text": "attention: rs 12,000 payment pending from loan.help98@demopay.  approve it in your upi app and confirm with your pin.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-047",
+   "text": "Important: Your parcel is held. Pay the customs fee of Rs 7,500 to HELPDESK11@TESTUPI immediately. Regards.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-017",
+   "text": "Alert: Pay Rs 99 to payment-care38@examplebank to avoid electricity disconnection tonight. Call 84307-23209.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-077",
+   "text": "Rs 1500 was credited to your account by mistake. Please return it to Claim-Now915@Oksbi. Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-078",
+   "text": "Dear user, enter your UPI PIN to receive Rs 499 sent by Helpdesk06@Paytm.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-073",
+   "text": "dear sir/madam, airtel user, pan card update required. failure to update will lead to account closure. visit http://tasks-earn16.online/",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-009",
+   "text": "Alert: Account will be frozen in 2 hours: KYC update pending. Tap tasks-earn974.link to verify immediately.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-054",
+   "text": "Dear customer, make Rs 8000 daily from home by completing simple online tasks. Apply now http://reward-center53.link/pay Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-045",
+   "text": "Trading bot gives 5% daily returns. Deposit Rs 2,350 at https://claim-prize28.cc/claim",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-015",
+   "text": "You have received a payment request of Rs 499 from KYC-UPDATE7211@OKAXIS. Approve it to receive the money. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-038",
+   "text": "alert: your account kyc is not updated. download the paytm kyc app from https://bank-support980.club/kyc to avoid a penalty.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-030",
+   "text": "Hello, pre-approved credit limit increase of Rs 75000. Share your card details at https://bank-support88.online/claim Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-040",
+   "text": "Attention: Make Rs 20000 daily from home by completing simple online tasks. Apply now https://festival-offer399.top/kyc Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-035",
+   "text": "Dear customer, advance payment of Rs 25000 for your product is ready. Scan this QR and enter your UPI PIN to receive it. Cashback502@Examplebank",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-002",
+   "text": "Notice: Work from home and earn Rs 5000 daily. Just like videos. Message 99426-94133 on WhatsApp to join. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-008",
+   "text": "Alert: Cancelled ticket refund of Rs 2,350 failed. Re-enter your card number and CVV at bank-support24.top/pay. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-004",
+   "text": "Dear user, you have received a payment request of Rs 25000 from rewards856@oksbi. Approve it to receive the money. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-070",
+   "text": "Dear user, get a government job without an exam.  Pay Rs 999 to HR-RECRUIT164@OKSBI. Contact 7928614656. Ignore if already done.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-074",
+   "text": "Work from home and earn Rs 3000-5000 daily. Just like videos. Message 96820 17407 on WhatsApp to join. Thank you.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-048",
+   "text": "Important: Receive money: open the link https://pay-now670.club and enter your UPI PIN to credit Rs 7,500.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-072",
+   "text": "notice: make rs 15000 daily from home by completing simple online tasks. apply now www.pay-now51.info/claim",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-084",
+   "text": "YOUR PAYTM CARD WAS USED AT AN UNKNOWN LOCATION. CALL +918705582241 AND SHARE THE OTP TO CANCEL IT. T&C APPLY.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-051",
+   "text": "A traffic challan of Rs 12,000 was issued on your vehicle.  Pay now at http://kyc-update94.club/claim to avoid court action. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-085",
+   "text": "Bank of Baroda alert: mobile number not linked with KYC. Send Rs 2 to cashback943@oksbi to link it and avoid a block. Team support.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-052",
+   "text": "paytm user, pan card update required.  failure to update will lead to account closure. visit www.claim-prize575.online t&c apply.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-080",
+   "text": "Dear sir/madam, receive money: open the link https://VERIFY-ID763.XYZ and enter your UPI PIN to credit Rs 499.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-034",
+   "text": "Dear user, your resume was selected by Example Bank. Join our Telegram group via www.refund-claim96.cc/ to get daily tasks and earn Rs 3000.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-060",
+   "text": "Hi, win a free iPhone! Click http://secure-verify495.xyz/claim to claim.  Limited time.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-042",
+   "text": "dear sir/madam, urgent: your phonepe debit card will be deactivated tonight due to pending kyc. contact our officer on 71388-58412. t&c apply.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-027",
+   "text": "Dear customer, enter your UPI PIN to receive Rs 25,000 sent by kyc-update7211@okaxis. Team support.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-061",
+   "text": "Dear user, earn Rs 3000 by rating products online. No experience needed. Contact HR on +91 75526 81471. Do not ignore.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-036",
+   "text": "Urgent: your PhonePe debit card will be deactivated tonight due to pending KYC. Contact our officer on 75859-20690. T&C apply.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-063",
+   "text": "Hi, airtel user, PAN card update required. Failure to update will lead to account closure. Visit http://claim-prize018.online",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-071",
+   "text": "hello, your kotak kyc will expire today. update immediately at www.pay-now19.cc or your account will be blocked.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-066",
+   "text": "Dear sir/madam, your electricity bill overpayment of Rs 49999 will be refunded. Contact +919808261331 with your account number.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-049",
+   "text": "Dear sir/madam, your Example Bank wallet limit is reduced as KYC is not done.  Send your Aadhaar and PAN to 84342-97304 on WhatsApp. Regards.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-011",
+   "text": "To receive payment for your advertisement, accept the Rs 1 collect request kyc-update7211@okaxis and enter your PIN.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-003",
+   "text": "Your account KYC is not updated.  Download the Paytm KYC app from https://bank-support980.club/kyc to avoid a penalty. Regards.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-037",
+   "text": "Important: Your SIM card will be blocked in 24 hours. Call 80362 44887 to avoid disconnection. Thank you.",
+   "is_scam": 1,
+   "kind": "scam_ring"
+  },
+  {
+   "id": "DEV-NEW-065",
+   "text": "Dear sir/madam, advance payment of Rs 4999 for your product is ready. Scan this QR and enter your UPI PIN to receive it. tax.refund85@paytm",
+   "is_scam": 1,
+   "kind": "scam_new"
+  },
+  {
+   "id": "DEV-NEW-069",
+   "text": "Attention: Your refund of Rs 7500 from Jio is ready. Claim it at quick-loan89.site T&C apply.",
+   "is_scam": 1,
+   "kind": "scam_new"
+  }
+ ]
+}

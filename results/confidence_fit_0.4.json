@@ -1,0 +1,39 @@
+{
+  "n_dev": 458,
+  "kinds": {
+    "scam": 143,
+    "legit": 88,
+    "legit_decoy": 55,
+    "scam_ring": 45,
+    "neutral_ring_scam": 40,
+    "scam_new": 40,
+    "neutral_decoy_legit": 27,
+    "neutral_clean_legit": 20
+  },
+  "decoy_rate": 0.4,
+  "coef": {
+    "clf_logit": 0.5010516992268282,
+    "graph_log_links": -0.43269036402236805,
+    "guidance_top_cosine": -0.00905094818353558
+  },
+  "intercept": -0.5692051977181876,
+  "accuracy_cv": 0.8406113537117904,
+  "accuracy_classifier_only_cv": 0.8362445414847162,
+  "accuracy_raw_classifier": 0.8296943231441049,
+  "logloss_cv": 0.4104783360042,
+  "logloss_classifier_only_cv": 0.4114447785900517,
+  "t_hi": 0.871,
+  "t_lo": 0.6855,
+  "accepted_share_cv": 0.5393013100436681,
+  "accepted_accuracy_cv": 0.951417004048583,
+  "escalate_share_cv": 0.06768558951965066,
+  "retry_share_cv": 0.3930131004366812,
+  "tau_guidance": {
+    "tau": 0.31385067105293274,
+    "max_out_of_corpus": 0.286554217338562,
+    "min_in_corpus": 0.34114712476730347,
+    "separable": true,
+    "n_in": 50,
+    "n_out": 12
+  }
+}

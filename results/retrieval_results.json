@@ -1,0 +1,307 @@
+{
+  "n_in_corpus": 50,
+  "n_out_of_corpus": 12,
+  "overall": {
+    "bm25": {
+      "latency_ms": 0.3721040000891662,
+      "n": 50,
+      "recall_at_5": 0.8533333333333333,
+      "recall_at_5_ci95": [
+        0.77,
+        0.93
+      ],
+      "hit_at_5": 0.94,
+      "hit_at_5_ci95": [
+        0.86,
+        1.0
+      ],
+      "mrr": 0.8611904761904762,
+      "mrr_ci95": [
+        0.7761785714285715,
+        0.9366666666666668
+      ]
+    },
+    "dense": {
+      "latency_ms": 11.186106000059226,
+      "n": 50,
+      "recall_at_5": 0.8066666666666668,
+      "recall_at_5_ci95": [
+        0.72325,
+        0.8833333333333334
+      ],
+      "hit_at_5": 0.94,
+      "hit_at_5_ci95": [
+        0.86,
+        1.0
+      ],
+      "mrr": 0.8233030303030303,
+      "mrr_ci95": [
+        0.733939393939394,
+        0.9046787878787879
+      ]
+    },
+    "hybrid": {
+      "latency_ms": 11.794730000037816,
+      "n": 50,
+      "recall_at_5": 0.8466666666666666,
+      "recall_at_5_ci95": [
+        0.76,
+        0.92
+      ],
+      "hit_at_5": 0.94,
+      "hit_at_5_ci95": [
+        0.86,
+        1.0
+      ],
+      "mrr": 0.8777142857142857,
+      "mrr_ci95": [
+        0.799402380952381,
+        0.9495238095238094
+      ]
+    }
+  },
+  "by_type": {
+    "keyword": {
+      "bm25": {
+        "latency_ms": 0.1592625001194392,
+        "n": 16,
+        "recall_at_5": 1.0,
+        "recall_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "hit_at_5": 1.0,
+        "hit_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr": 1.0,
+        "mrr_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "dense": {
+        "latency_ms": 13.526787500154569,
+        "n": 16,
+        "recall_at_5": 0.96875,
+        "recall_at_5_ci95": [
+          0.90625,
+          1.0
+        ],
+        "hit_at_5": 1.0,
+        "hit_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr": 0.96875,
+        "mrr_ci95": [
+          0.90625,
+          1.0
+        ]
+      },
+      "hybrid": {
+        "latency_ms": 12.009893750359879,
+        "n": 16,
+        "recall_at_5": 1.0,
+        "recall_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "hit_at_5": 1.0,
+        "hit_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr": 0.96875,
+        "mrr_ci95": [
+          0.90625,
+          1.0
+        ]
+      },
+      "n": 16
+    },
+    "message": {
+      "bm25": {
+        "latency_ms": 0.24957857138880563,
+        "n": 14,
+        "recall_at_5": 0.8333333333333333,
+        "recall_at_5_ci95": [
+          0.7142857142857143,
+          0.9404761904761905
+        ],
+        "hit_at_5": 1.0,
+        "hit_at_5_ci95": [
+          1.0,
+          1.0
+        ],
+        "mrr": 0.7797619047619048,
+        "mrr_ci95": [
+          0.613095238095238,
+          0.9285714285714286
+        ]
+      },
+      "dense": {
+        "latency_ms": 14.926514285824462,
+        "n": 14,
+        "recall_at_5": 0.5833333333333333,
+        "recall_at_5_ci95": [
+          0.41666666666666663,
+          0.75
+        ],
+        "hit_at_5": 0.8571428571428571,
+        "hit_at_5_ci95": [
+          0.6428571428571429,
+          1.0
+        ],
+        "mrr": 0.6463203463203463,
+        "mrr_ci95": [
+          0.459280303030303,
+          0.8344480519480517
+        ]
+      },
+      "hybrid": {
+        "latency_ms": 12.785592857133972,
+        "n": 14,
+        "recall_at_5": 0.7619047619047619,
+        "recall_at_5_ci95": [
+          0.5833333333333334,
+          0.9047619047619048
+        ],
+        "hit_at_5": 0.9285714285714286,
+        "hit_at_5_ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "mrr": 0.8078231292517007,
+        "mrr_ci95": [
+          0.6377551020408162,
+          0.9523809523809524
+        ]
+      },
+      "n": 14
+    },
+    "situation": {
+      "bm25": {
+        "latency_ms": 0.2539399994930136,
+        "n": 20,
+        "recall_at_5": 0.75,
+        "recall_at_5_ci95": [
+          0.575,
+          0.9
+        ],
+        "hit_at_5": 0.85,
+        "hit_at_5_ci95": [
+          0.7,
+          1.0
+        ],
+        "mrr": 0.8071428571428572,
+        "mrr_ci95": [
+          0.6464285714285714,
+          0.95
+        ]
+      },
+      "dense": {
+        "latency_ms": 12.46672999986913,
+        "n": 20,
+        "recall_at_5": 0.8333333333333333,
+        "recall_at_5_ci95": [
+          0.7,
+          0.9416666666666667
+        ],
+        "hit_at_5": 0.95,
+        "hit_at_5_ci95": [
+          0.85,
+          1.0
+        ],
+        "mrr": 0.8308333333333333,
+        "mrr_ci95": [
+          0.6833125,
+          0.95
+        ]
+      },
+      "hybrid": {
+        "latency_ms": 11.138530000062019,
+        "n": 20,
+        "recall_at_5": 0.7833333333333333,
+        "recall_at_5_ci95": [
+          0.625,
+          0.9166666666666666
+        ],
+        "hit_at_5": 0.9,
+        "hit_at_5_ci95": [
+          0.75,
+          1.0
+        ],
+        "mrr": 0.8538095238095238,
+        "mrr_ci95": [
+          0.7076190476190476,
+          0.975
+        ]
+      },
+      "n": 20
+    }
+  },
+  "abstention_check": {
+    "scam_adjacent_n": 5,
+    "dense_top1_cosine_auroc_scam_adjacent_only": 1.0,
+    "bm25_top1_score_auroc_scam_adjacent_only": 0.9600000000000001,
+    "dense_top1_max_out_of_corpus": 0.286554217338562,
+    "dense_top1_min_in_corpus": 0.34114712476730347,
+    "dense_top1_cosine_auroc": 1.0,
+    "bm25_top1_score_auroc": 0.9583333333333334,
+    "dense_top1_mean_in_corpus": 0.5491058027744293,
+    "dense_top1_mean_out_of_corpus": 0.2009847747782866,
+    "note": "AUROC 0.5 = scores carry no signal; 1.0 = perfect separation."
+  },
+  "hybrid_misses_at_5": [
+    {
+      "id": "Q007",
+      "type": "situation",
+      "query": "Is it safe to plug my phone into the charger at the airport",
+      "gold": [
+        "RBI-BEAWARE/A11/modus-operandi",
+        "RBI-BEAWARE/A11/precautions"
+      ],
+      "top5": [
+        "RBI-BEAWARE/C/for-safe-internet-browsing",
+        "RBI-BEAWARE/C/factors-indicating-that-a-phone-is-being-spied",
+        "RBI-BEAWARE/C/for-safe-internet-banking",
+        "RBI-BEAWARE/A10/precautions",
+        "RBI-BEAWARE/C/for-device-computer-security"
+      ]
+    },
+    {
+      "id": "Q017",
+      "type": "situation",
+      "query": "I think I have been cheated online, what should I do first",
+      "gold": [
+        "RBI-BEAWARE/C/actions-to-be-taken-after-occurrence-of-a-fraud",
+        "RBI-BEAWARE/C/file-a-complaint"
+      ],
+      "top5": [
+        "RBI-BEAWARE/A13/precautions",
+        "RBI-BEAWARE/A3/precautions",
+        "RBI-BEAWARE/A7/precautions",
+        "RBI-BEAWARE/C/general-precautions",
+        "RBI-BEAWARE/A10/precautions"
+      ]
+    },
+    {
+      "id": "Q044",
+      "type": "message",
+      "query": "Your SIM will be blocked in 24 hours. Call 9123456789 and share the OTP to continue service",
+      "gold": [
+        "RBI-BEAWARE/A2/modus-operandi",
+        "RBI-BEAWARE/A2/precautions"
+      ],
+      "top5": [
+        "RBI-BEAWARE/A7/modus-operandi",
+        "RBI-BEAWARE/A7/precautions",
+        "RBI-BEAWARE/C/actions-to-be-taken-after-occurrence-of-a-fraud",
+        "RBI-BEAWARE/G/vishing",
+        "RBI-BEAWARE/B3/modus-operandi"
+      ]
+    }
+  ]
+}

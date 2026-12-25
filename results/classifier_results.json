@@ -1,0 +1,290 @@
+{
+  "binary": {
+    "task": "binary",
+    "labels": [
+      "legitimate",
+      "spam"
+    ],
+    "models": [
+      {
+        "model": "TF-IDF + logistic regression",
+        "macro_f1": 0.9799173378550233,
+        "macro_precision": 0.9799173378550233,
+        "macro_recall": 0.9799173378550233,
+        "macro_f1_ci95": [
+          0.9629688704682025,
+          0.9937558693180882
+        ],
+        "temperature": 0.20214635484306098,
+        "ece_uncalibrated": 0.15499848107648703,
+        "ece_calibrated": 0.004563796198821574,
+        "accuracy": 0.9920844327176781,
+        "n_test": 758,
+        "hyperparameters": {
+          "C": 0.3
+        },
+        "latency_ms_per_message": 1.6187521108178176,
+        "spam_class": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9642857142857143,
+          "f1": 0.9642857142857143
+        }
+      },
+      {
+        "model": "DistilBERT",
+        "macro_f1": 0.9766915740874966,
+        "macro_precision": 0.9742417620837339,
+        "macro_recall": 0.9791754980924121,
+        "macro_f1_ci95": [
+          0.957485668702537,
+          0.992776334864267
+        ],
+        "temperature": 1.0868755560013965,
+        "ece_uncalibrated": 0.00844413296260369,
+        "ece_calibrated": 0.00839460660097636,
+        "accuracy": 0.9907651715039578,
+        "n_test": 758,
+        "latency_ms_per_message": 24.36721965699267,
+        "device": "cpu",
+        "trained_temperature_matches": true,
+        "spam_class": {
+          "precision": 0.9529411764705882,
+          "recall": 0.9642857142857143,
+          "f1": 0.9585798816568047
+        }
+      }
+    ]
+  },
+  "type": {
+    "task": "type",
+    "labels": [
+      "fake_kyc",
+      "refund",
+      "job_offer",
+      "upi_collect",
+      "other_scam",
+      "legitimate"
+    ],
+    "models": [
+      {
+        "model": "TF-IDF + logistic regression",
+        "macro_f1": 0.695034449876854,
+        "macro_precision": 0.7284829870880595,
+        "macro_recall": 0.7184770784770785,
+        "macro_f1_ci95": [
+          0.45785791197404385,
+          0.8192179349134651
+        ],
+        "temperature": 0.4130242247376665,
+        "ece_uncalibrated": 0.20694961086575575,
+        "ece_calibrated": 0.08205835235549648,
+        "accuracy": 0.7297297297297297,
+        "n_test": 518,
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "latency_ms_per_message": 2.2555083011574912
+      },
+      {
+        "model": "DistilBERT",
+        "macro_f1": 0.8103260813588561,
+        "macro_precision": 0.8731268731268731,
+        "macro_recall": 0.8213209013209012,
+        "macro_f1_ci95": [
+          0.5976028628406136,
+          0.9236463237234048
+        ],
+        "temperature": 1.2705716297389822,
+        "ece_uncalibrated": 0.13409097792434405,
+        "ece_calibrated": 0.10047835450775514,
+        "accuracy": 0.8108108108108109,
+        "n_test": 518,
+        "latency_ms_per_message": 11.591597490346553,
+        "device": "cpu",
+        "trained_temperature_matches": true
+      }
+    ],
+    "per_class": {
+      "DistilBERT": {
+        "fake_kyc": {
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334,
+          "support": 75
+        },
+        "refund": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 75
+        },
+        "job_offer": {
+          "precision": 1.0,
+          "recall": 0.5733333333333334,
+          "f1": 0.7288135593220338,
+          "support": 75
+        },
+        "upi_collect": {
+          "precision": 0.5244755244755245,
+          "recall": 1.0,
+          "f1": 0.6880733944954128,
+          "support": 75
+        },
+        "other_scam": {
+          "precision": 1.0,
+          "recall": 0.6133333333333333,
+          "f1": 0.7603305785123967,
+          "support": 75
+        },
+        "legitimate": {
+          "precision": 1.0,
+          "recall": 0.7412587412587412,
+          "f1": 0.8514056224899599,
+          "support": 143
+        }
+      },
+      "baseline": {
+        "fake_kyc": {
+          "precision": 0.8461538461538461,
+          "recall": 0.7333333333333333,
+          "f1": 0.7857142857142857,
+          "support": 75
+        },
+        "refund": {
+          "precision": 0.8241758241758241,
+          "recall": 1.0,
+          "f1": 0.9036144578313253,
+          "support": 75
+        },
+        "job_offer": {
+          "precision": 0.9259259259259259,
+          "recall": 0.6666666666666666,
+          "f1": 0.7751937984496124,
+          "support": 75
+        },
+        "upi_collect": {
+          "precision": 0.5144927536231884,
+          "recall": 0.9466666666666667,
+          "f1": 0.6666666666666666,
+          "support": 75
+        },
+        "other_scam": {
+          "precision": 0.46153846153846156,
+          "recall": 0.16,
+          "f1": 0.2376237623762376,
+          "support": 75
+        },
+        "legitimate": {
+          "precision": 0.7986111111111112,
+          "recall": 0.8041958041958042,
+          "f1": 0.8013937282229965,
+          "support": 143
+        }
+      }
+    },
+    "confusion_matrix_distilbert": [
+      [
+        75,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        75,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        43,
+        32,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        75,
+        0,
+        0
+      ],
+      [
+        18,
+        0,
+        0,
+        11,
+        46,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        25,
+        0,
+        106
+      ]
+    ],
+    "legitimate_false_positive_rates": {
+      "synthetic_bank": {
+        "n": 75,
+        "baseline_false_positive_rate": 0.37333333333333335,
+        "distilbert_false_positive_rate": 0.49333333333333335
+      },
+      "uci_ham": {
+        "n": 68,
+        "baseline_false_positive_rate": 0.0,
+        "distilbert_false_positive_rate": 0.0
+      }
+    },
+    "hardest_test_templates": [
+      {
+        "template_id": "job_offer_11",
+        "bert_ok": 0.0,
+        "base_ok": 0.0
+      },
+      {
+        "template_id": "legitimate_17",
+        "bert_ok": 0.0,
+        "base_ok": 0.04
+      },
+      {
+        "template_id": "other_scam_15",
+        "bert_ok": 0.36,
+        "base_ok": 0.32
+      },
+      {
+        "template_id": "legitimate_06",
+        "bert_ok": 0.52,
+        "base_ok": 0.84
+      },
+      {
+        "template_id": "other_scam_00",
+        "bert_ok": 0.56,
+        "base_ok": 0.0
+      }
+    ],
+    "test_templates": 86
+  },
+  "transfer_check": {
+    "n": 518,
+    "scam_share": 0.7239382239382239,
+    "baseline": {
+      "recall_on_payment_scams": 0.736,
+      "false_positive_rate_on_bank_messages": 0.6,
+      "false_positive_rate_on_uci_ham": 0.0
+    },
+    "distilbert": {
+      "recall_on_payment_scams": 1.0,
+      "false_positive_rate_on_bank_messages": 0.8266666666666667,
+      "false_positive_rate_on_uci_ham": 0.0
+    }
+  }
+}

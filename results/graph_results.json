@@ -1,0 +1,95 @@
+{
+  "graph": {
+    "cases": 269,
+    "rings": 14,
+    "ring_cases": 119,
+    "borrowed_entity_cases": 6,
+    "stats": {
+      "Case": 269,
+      "Phone": 68,
+      "UPI": 76,
+      "URL": 76,
+      "Brand": 16,
+      "relationships": 435
+    }
+  },
+  "configs": {
+    "phone + UPI, 1 hop (README default)": {
+      "link_rate": 0.5555555555555556,
+      "precision": 0.9649122807017544,
+      "ceiling_one_hop": 0.5555555555555556,
+      "ring_coverage_when_linked": 0.2963809523809524,
+      "false_link_rate": 0.0,
+      "avg_cases_returned": 1.2666666666666666,
+      "ms_per_lookup": 0.009612941154473982,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "phone + UPI + URL, 1 hop": {
+      "link_rate": 0.9333333333333333,
+      "precision": 0.9469026548672567,
+      "ceiling_one_hop": 0.9333333333333333,
+      "ring_coverage_when_linked": 0.31683673469387763,
+      "false_link_rate": 0.0,
+      "avg_cases_returned": 2.511111111111111,
+      "ms_per_lookup": 0.008950588241585886,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "phone + UPI, 2 hops": {
+      "link_rate": 0.5555555555555556,
+      "precision": 0.96875,
+      "ceiling_one_hop": 0.5555555555555556,
+      "ring_coverage_when_linked": 0.32438095238095244,
+      "false_link_rate": 0.0,
+      "avg_cases_returned": 1.4222222222222223,
+      "ms_per_lookup": 0.009008235354164807,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "phone + UPI + URL, 2 hops": {
+      "link_rate": 0.9333333333333333,
+      "precision": 0.9577464788732394,
+      "ceiling_one_hop": 0.9333333333333333,
+      "ring_coverage_when_linked": 0.38588435374149654,
+      "false_link_rate": 0.0,
+      "avg_cases_returned": 3.1555555555555554,
+      "ms_per_lookup": 0.02154823525736848,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "phone + UPI, 1 hop, NO normalisation": {
+      "link_rate": 0.3111111111111111,
+      "precision": 0.9523809523809523,
+      "ceiling_one_hop": 0.5555555555555556,
+      "ring_coverage_when_linked": 0.20986394557823132,
+      "false_link_rate": 0.0,
+      "avg_cases_returned": 0.4666666666666667,
+      "ms_per_lookup": 0.008507058812349843,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "brand only (strawman)": {
+      "link_rate": 0.24444444444444444,
+      "precision": 0.2578125,
+      "ceiling_one_hop": null,
+      "ring_coverage_when_linked": 0.33722943722943716,
+      "false_link_rate": 0.375,
+      "avg_cases_returned": 2.8444444444444446,
+      "ms_per_lookup": 0.030241176414967735,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    },
+    "phone + UPI + brand (strawman)": {
+      "link_rate": 0.6888888888888889,
+      "precision": 0.47619047619047616,
+      "ceiling_one_hop": 0.5555555555555556,
+      "ring_coverage_when_linked": 0.33149001536098316,
+      "false_link_rate": 0.375,
+      "avg_cases_returned": 3.7333333333333334,
+      "ms_per_lookup": 0.03987294118868543,
+      "n_ring_messages": 45,
+      "n_unrelated_messages": 40
+    }
+  }
+}

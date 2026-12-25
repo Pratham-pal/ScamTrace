@@ -1,0 +1,79 @@
+{
+  "uci_dedup": {
+    "start": 5572,
+    "exact_duplicates_removed": 415,
+    "near_duplicates_removed": 106,
+    "final": 5051
+  },
+  "binary": {
+    "train": {
+      "rows": 3535,
+      "spam": 393,
+      "legitimate": 3142
+    },
+    "val": {
+      "rows": 758,
+      "spam": 84,
+      "legitimate": 674
+    },
+    "test": {
+      "rows": 758,
+      "spam": 84,
+      "legitimate": 674
+    }
+  },
+  "type": {
+    "train": {
+      "rows": 2113,
+      "templates": 386,
+      "per_class": {
+        "fake_kyc": 300,
+        "refund": 300,
+        "job_offer": 300,
+        "upi_collect": 300,
+        "other_scam": 300,
+        "legitimate": 613
+      },
+      "per_source": {
+        "synthetic_scam": 1500,
+        "uci_ham": 314,
+        "synthetic_bank": 299
+      }
+    },
+    "val": {
+      "rows": 518,
+      "templates": 86,
+      "per_class": {
+        "fake_kyc": 75,
+        "refund": 75,
+        "job_offer": 75,
+        "upi_collect": 75,
+        "other_scam": 75,
+        "legitimate": 143
+      },
+      "per_source": {
+        "synthetic_scam": 375,
+        "synthetic_bank": 75,
+        "uci_ham": 68
+      }
+    },
+    "test": {
+      "rows": 518,
+      "templates": 86,
+      "per_class": {
+        "fake_kyc": 75,
+        "refund": 75,
+        "job_offer": 75,
+        "upi_collect": 75,
+        "other_scam": 75,
+        "legitimate": 143
+      },
+      "per_source": {
+        "synthetic_scam": 375,
+        "synthetic_bank": 75,
+        "uci_ham": 68
+      }
+    }
+  },
+  "leakage_checks": "passed (no shared template_id or text between splits)"
+}

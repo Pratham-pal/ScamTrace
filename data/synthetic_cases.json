@@ -1,0 +1,3830 @@
+{
+ "note": "Synthetic. All phone numbers, UPI IDs and URLs are invented. 'ring' and 'latent_entities' are evaluation ground truth and are never loaded into the graph.",
+ "seed": 21,
+ "rings": [
+  {
+   "id": "RING-01",
+   "types": [
+    "fake_kyc",
+    "upi_collect"
+   ],
+   "brands": [
+    "Google Pay",
+    "Bank of Baroda"
+   ],
+   "entities": {
+    "phone": [
+     "7782883005",
+     "9123306697"
+    ],
+    "upi": [
+     "refund.desk871@ybl",
+     "kyc-update11@examplebank"
+    ],
+    "url": [
+     "refund-claim672.link",
+     "pay-now13.in/pay"
+    ]
+   },
+   "size": 6
+  },
+  {
+   "id": "RING-02",
+   "types": [
+    "refund",
+    "upi_collect"
+   ],
+   "brands": [
+    "Axis Bank",
+    "Paytm"
+   ],
+   "entities": {
+    "phone": [
+     "7864578657",
+     "9401270718"
+    ],
+    "upi": [
+     "hr-recruit9589@demopay",
+     "verify2555@okaxis"
+    ],
+    "url": [
+     "secure-verify12.club/kyc"
+    ]
+   },
+   "size": 7
+  },
+  {
+   "id": "RING-03",
+   "types": [
+    "job_offer"
+   ],
+   "brands": [
+    "PhonePe"
+   ],
+   "entities": {
+    "phone": [
+     "7905786332",
+     "6767040440"
+    ],
+    "upi": [
+     "seller.pay26@demopay",
+     "ordersupport2270@okaxis"
+    ],
+    "url": [
+     "claim-prize035.link/kyc"
+    ]
+   },
+   "size": 11
+  },
+  {
+   "id": "RING-04",
+   "types": [
+    "upi_collect"
+   ],
+   "brands": [
+    "Kotak",
+    "ICICI Bank"
+   ],
+   "entities": {
+    "phone": [
+     "8206204953",
+     "9462221612"
+    ],
+    "upi": [
+     "kyc-update7211@okaxis",
+     "rewards856@oksbi"
+    ],
+    "url": [
+     "verify-id22.club"
+    ]
+   },
+   "size": 5
+  },
+  {
+   "id": "RING-05",
+   "types": [
+    "other_scam"
+   ],
+   "brands": [
+    "Punjab National Bank"
+   ],
+   "entities": {
+    "phone": [
+     "6671692349",
+     "8036244887"
+    ],
+    "upi": [
+     "payment-care9089@ybl",
+     "prize988@sampleupi"
+    ],
+    "url": [
+     "verify-id351.site/claim"
+    ]
+   },
+   "size": 6
+  },
+  {
+   "id": "RING-06",
+   "types": [
+    "fake_kyc"
+   ],
+   "brands": [
+    "Airtel"
+   ],
+   "entities": {
+    "phone": [
+     "9890778866",
+     "6300603496"
+    ],
+    "upi": [
+     "seller.pay366@ybl",
+     "tax.refund10@oksbi"
+    ],
+    "url": [
+     "pay-now937.online"
+    ]
+   },
+   "size": 12
+  },
+  {
+   "id": "RING-07",
+   "types": [
+    "refund"
+   ],
+   "brands": [
+    "Kotak",
+    "Flipkart"
+   ],
+   "entities": {
+    "phone": [
+     "9802534621",
+     "7184967126"
+    ],
+    "upi": [
+     "customer.care5593@okaxis",
+     "helpdesk58@okaxis"
+    ],
+    "url": [
+     "claim-prize39.online/claim"
+    ]
+   },
+   "size": 7
+  },
+  {
+   "id": "RING-08",
+   "types": [
+    "job_offer"
+   ],
+   "brands": [
+    "PhonePe",
+    "Example Bank"
+   ],
+   "entities": {
+    "phone": [
+     "9942694133",
+     "6550189069"
+    ],
+    "upi": [
+     "loan.help7308@testupi",
+     "payment-care375@examplebank"
+    ],
+    "url": [
+     "refund-claim96.cc",
+     "quick-loan66.cc"
+    ]
+   },
+   "size": 8
+  },
+  {
+   "id": "RING-09",
+   "types": [
+    "upi_collect"
+   ],
+   "brands": [
+    "Example Bank",
+    "Punjab National Bank"
+   ],
+   "entities": {
+    "phone": [
+     "6911632078",
+     "9752425440"
+    ],
+    "upi": [
+     "helpdesk1281@sampleupi",
+     "cashback502@examplebank"
+    ],
+    "url": [
+     "quick-loan201.in/kyc",
+     "account-safe633.cc/claim"
+    ]
+   },
+   "size": 6
+  },
+  {
+   "id": "RING-10",
+   "types": [
+    "other_scam"
+   ],
+   "brands": [
+    "Axis Bank"
+   ],
+   "entities": {
+    "phone": [
+     "6598205772",
+     "9040398914"
+    ],
+    "upi": [
+     "easyjobs75@examplebank",
+     "cashback94@examplebank"
+    ],
+    "url": [
+     "claim-prize28.cc/claim",
+     "bank-support88.online/claim"
+    ]
+   },
+   "size": 10
+  },
+  {
+   "id": "RING-11",
+   "types": [
+    "fake_kyc"
+   ],
+   "brands": [
+    "PhonePe"
+   ],
+   "entities": {
+    "phone": [
+     "7585920690",
+     "7138858412"
+    ],
+    "upi": [
+     "hr-recruit6977@sampleupi",
+     "customer.care266@sampleupi"
+    ],
+    "url": [
+     "pay-now087.in",
+     "tasks-earn974.link"
+    ]
+   },
+   "size": 7
+  },
+  {
+   "id": "RING-12",
+   "types": [
+    "refund"
+   ],
+   "brands": [
+    "HDFC Bank",
+    "Example Bank"
+   ],
+   "entities": {
+    "phone": [
+     "8973738700",
+     "8275756979"
+    ],
+    "upi": [
+     "helpdesk154@oksbi",
+     "payment-care95@demopay"
+    ],
+    "url": [
+     "bank-support24.top/pay",
+     "quick-loan83.link/claim"
+    ]
+   },
+   "size": 12
+  },
+  {
+   "id": "RING-13",
+   "types": [
+    "job_offer",
+    "job_offer"
+   ],
+   "brands": [
+    "HDFC Bank",
+    "Axis Bank"
+   ],
+   "entities": {
+    "phone": [
+     "7404601980",
+     "7977888560"
+    ],
+    "upi": [
+     "cashback56@oksbi",
+     "loan.help8937@sampleupi"
+    ],
+    "url": [
+     "festival-offer399.top/kyc"
+    ]
+   },
+   "size": 12
+  },
+  {
+   "id": "RING-14",
+   "types": [
+    "upi_collect",
+    "fake_kyc"
+   ],
+   "brands": [
+    "Paytm",
+    "Jio"
+   ],
+   "entities": {
+    "phone": [
+     "8430723209",
+     "7238128161"
+    ],
+    "upi": [
+     "payment-care38@examplebank",
+     "helpdesk39@demopay"
+    ],
+    "url": [
+     "bank-support980.club/kyc"
+    ]
+   },
+   "size": 10
+  }
+ ],
+ "cases": [
+  {
+   "id": "CASE-001",
+   "text": "Final reminder: link your Aadhaar to your PhonePe account today or it will be locked. Update: http://tasks-earn974.link/ Do not ignore.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-002",
+   "text": "Dear sir/madam, example Bank refund team: your refund of Rs 12000 is on hold. Pay a processing fee of Rs 499 to helpdesk154@oksbi. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "upi": "helpdesk154@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-003",
+   "text": "Notice: Your mobile will be disconnected. Pay Rs 5 to PAYMENT-CARE38@EXAMPLEBANK to continue service. Helpline 72381-28161 Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "phone": "7238128161",
+    "upi": "payment-care38@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-004",
+   "text": "Dear sir/madam, customs officer: a package in your name contains illegal items.  Contact 80362 44887 to settle it. Thank you.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-005",
+   "text": "Stock tips with 100% guaranteed profit. Join our VIP group at www.verify-id351.site/claim",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "url": "verify-id351.site/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-006",
+   "text": "Hi, paytm is hiring data entry staff.  Salary Rs 15000 per month. Apply at https://tasks-earn974.link",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-007",
+   "text": "Collect request from customer.care8619@sampleupi for Rs 49999. Accept to claim your prize. Team support.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "customer.care8619@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-008",
+   "text": "Notice: Your parcel is held. Pay the customs fee of Rs 4999 to refund.desk9280@demopay immediately. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "refund.desk9280@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-009",
+   "text": "Hi, collect request from Ordersupport184@Oksbi for Rs 999.  Accept to claim your prize. Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "ordersupport184@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-010",
+   "text": "FREELANCE ONLINE JOB WITH DAILY PAYMENT OF RS 3000-5000. DEPOSIT RS 25,000 TO START TASKS AT HTTPS://CLAIM-PRIZE035.LINK/KYC T&C APPLY.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "url": "claim-prize035.link/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-011",
+   "text": "hi, to receive your refund of rs 49,999, scan the qr code sent by our agent and enter your pin. team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {},
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-012",
+   "text": "your interview with kotak is scheduled.  pay an interview fee of rs 2 to ordersupport55@testupi to confirm your slot.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "ordersupport55@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-013",
+   "text": "Dear customer, your Bank of Baroda wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 6767040440 on WhatsApp.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6767040440"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-014",
+   "text": "Dear user, your Google Pay wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to +91 77828 83005 on WhatsApp. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-01",
+   "latent_entities": {
+    "phone": "7782883005"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-015",
+   "text": "Notice: Your Kotak account is suspended due to incomplete KYC. Call 68339-40566 now to reactivate.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6833940566"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-016",
+   "text": "Dear sir/madam, your electricity bill overpayment of Rs 12000 will be refunded. Contact 98025-34621 with your account number. Team support.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "phone": "9802534621"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-017",
+   "text": "Alert: To receive your refund of Rs 49,999, scan the QR code sent by our agent and enter your PIN.",
+   "scam_type": "refund",
+   "ring": "RING-02",
+   "latent_entities": {},
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-018",
+   "text": "your jio account is suspended due to incomplete kyc. call 84307-23209 now to reactivate. t&c apply.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "phone": "8430723209"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-019",
+   "text": "Re-KYC mandatory as per RBI guidelines. Verify your details here: http://verify-id06.club/kyc otherwise services will be discontinued. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id06.club/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-020",
+   "text": "Urgent: your Example Bank debit card will be deactivated tonight due to pending KYC. Contact our officer on 9505295251.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9505295251"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-021",
+   "text": "Advance payment of Rs 25000 for your product is ready. Scan this QR and enter your UPI PIN to receive it. Kyc-Update4513@Oksbi",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "kyc-update4513@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-022",
+   "text": "Important: Complete your e-KYC within 24 hours to avoid account freeze. Click www.pay-now937.online Do not ignore.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-023",
+   "text": "Hello, pay Rs 2 to Helpdesk345@Ybl as a token amount for the flat. Call 82043-66888 for details. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8204366888",
+    "upi": "helpdesk345@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-024",
+   "text": "Hello, your Paytm subscription refund of Rs 1500 is waiting.  Reply with your account number or call 74445-57828. Ignore if already done.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7444557828"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-025",
+   "text": "Dear customer, your Axis Bank card was used at an unknown location. Call +91 65016 28281 and share the OTP to cancel it. Regards.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6501628281"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-026",
+   "text": "Dear user, your Flipkart KYC will expire today. Update immediately at https://pay-now51.site/kyc or your account will be blocked. Do not ignore.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now51.site/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-027",
+   "text": "Notice: Offer letter from Airtel: salary Rs 15000. Pay Rs 2350 training fee to CLAIM-NOW40@SAMPLEUPI before joining. T&C apply.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "claim-now40@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-028",
+   "text": "Attention: Rs 999 was credited to your account by mistake. Please return it to VERIFY2555@OKAXIS. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "verify2555@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-029",
+   "text": "Attention: Advance payment of Rs 1,500 for your product is ready. Scan this QR and enter your UPI PIN to receive it. hr-recruit9589@demopay",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "hr-recruit9589@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-030",
+   "text": "Important: Axis Bank work from home opening. Fill the form at festival-offer36.club/pay; a refundable deposit of Rs 1500 is required. T&C apply.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "festival-offer36.club/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-031",
+   "text": "Dear user, your HDFC Bank order was cancelled. Refund of Rs 4,999 is pending. Call +91 82757 56979 to receive it.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8275756979"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-032",
+   "text": "Hello, instant loan of Rs 75000 approved without documents. Apply at pay-now88.info/claim Thank you.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now88.info/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-033",
+   "text": "Prepaid tasks available: earn commission on each order. Join the channel JOBS-APPLY28.XYZ/KYC and contact 77714 14221.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7771414221",
+    "url": "jobs-apply28.xyz/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-034",
+   "text": "Attention: Enter your UPI PIN to receive Rs 15,000 sent by prize9298@examplebank. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "prize9298@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-035",
+   "text": "Your Axis Bank account shows suspicious activity. Login at http://bank-support88.online/claim to secure it.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "bank-support88.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-036",
+   "text": "Dear user, pay Rs 199 to kyc-update7211@okaxis to unlock your lottery winnings of Rs 75000.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "kyc-update7211@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-037",
+   "text": "Notice: Your resume was selected by HDFC Bank. Join our Telegram group via www.festival-offer399.top/kyc to get daily tasks and earn Rs 3000. Do not ignore.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-038",
+   "text": "Hi, income tax refund of Rs 12000 approved. Verify your bank account at www.quick-loan651.xyz/pay to receive it.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan651.xyz/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-039",
+   "text": "I sent Rs 7500 to you by mistake. Please approve the collect request from Claim-Now54@Demopay to reverse it. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "claim-now54@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-040",
+   "text": "Cancelled ticket refund of Rs 999 failed. Re-enter your card number and CVV at http://secure-verify61.top/claim. T&C apply.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "secure-verify61.top/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-041",
+   "text": "dear customer, to keep your flipkart account active, complete kyc verification now. helpline 74524-57490 regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7452457490"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-042",
+   "text": "Notice: Punjab National Bank refund team: your refund of Rs 15,000 is on hold. Pay a processing fee of Rs 49 to hr-recruit57@okaxis. T&C apply.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "hr-recruit57@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-043",
+   "text": "Your SIM card will be blocked in 24 hours. Call 9795218489 to avoid disconnection.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9795218489"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-044",
+   "text": "Dear user, urgent hiring! Typing work from home. Pay Rs 199 for your ID card at ORDERSUPPORT2270@OKAXIS. Details: https://claim-prize035.link/kyc",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "upi": "ordersupport2270@okaxis",
+    "url": "claim-prize035.link/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-045",
+   "text": "Your electricity connection will be cut tonight due to an unpaid bill. Call 6647751094. Thank you.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6647751094"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-046",
+   "text": "HI, PAY RS 1 TO VERIFY1746@EXAMPLEBANK TO UNLOCK YOUR LOTTERY WINNINGS OF RS 4,999. THANK YOU.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "verify1746@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-047",
+   "text": "Your insurance premium refund of Rs 15,000 is ready for release. Call +918275756979 to confirm your details. T&C apply.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8275756979"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-048",
+   "text": "Dear user, airtel alert: mobile number not linked with KYC. Send Rs 11 to seller.pay366@ybl to link it and avoid a block. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "upi": "seller.pay366@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-049",
+   "text": "Hi, cancelled ticket refund of Rs 1,500 failed. Re-enter your card number and CVV at claim-prize39.online/claim. Regards.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "url": "claim-prize39.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-050",
+   "text": "Attention: Paytm: your KYC documents were rejected. Re-upload at https://bank-support980.club/kyc and pay a verification fee of Rs 199 to Helpdesk39@Demopay. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "upi": "helpdesk39@demopay",
+    "url": "bank-support980.club/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-051",
+   "text": "Attention: Refund initiated for a failed transaction of Rs 15,000. Accept the request from prize65@okaxis to get your money back. Team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "prize65@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-052",
+   "text": "Dear customer, KYC expired. Share the OTP you receive with our executive at 71774 95499 to renew your Flipkart account. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7177495499"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-053",
+   "text": "Alert: Instant loan of Rs 12,000 approved without documents. Apply at http://secure-verify76.info/ Ignore if already done.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "secure-verify76.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-054",
+   "text": "Earn money by liking YouTube videos. Rs 8000 per day guaranteed. Message 67670 40440. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "6767040440"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-055",
+   "text": "Rs 75,000 was credited to your account by mistake. Please return it to helpdesk154@oksbi. Thank you.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "upi": "helpdesk154@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-056",
+   "text": "NOTICE: CONGRATULATIONS, YOU ARE SHORTLISTED FOR A JOB AT PHONEPE.  PAY RS 999 SECURITY DEPOSIT TO LOAN.HELP7308@TESTUPI TO CONFIRM. TEAM SUPPORT.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "upi": "loan.help7308@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-057",
+   "text": "Hi, congratulations! You have won Rs 25000 in the lucky draw. Call 73839-47878 to claim your prize. Ignore if already done.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7383947878"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-058",
+   "text": "Attention: Your refund of Rs 1500 from Example Bank is ready. Claim it at http://quick-loan83.link/claim Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "quick-loan83.link/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-059",
+   "text": "Dear customer, your item was sold on the marketplace. Approve the request from Prize32@Sampleupi to get Rs 4,999 in your account. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "prize32@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-060",
+   "text": "Dear user, customs officer: a package in your name contains illegal items. Contact 80362 44887 to settle it.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-061",
+   "text": "Pay Rs 10 to kyc-update7211@okaxis as a token amount for the flat. Call +91 94622 21612 for details. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "phone": "9462221612",
+    "upi": "kyc-update7211@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-062",
+   "text": "Notice: Instant loan of Rs 999 approved without documents. Apply at http://refund-claim786.info/kyc",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "refund-claim786.info/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-063",
+   "text": "Hello, congratulations! You have won Rs 12,000 in the lucky draw. Call 97672-35487 to claim your prize. Regards.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9767235487"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-064",
+   "text": "Notice: Pay Rs 11 to Kyc-Update97@Ybl as a token amount for the flat. Call 6644688597 for details. Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6644688597",
+    "upi": "kyc-update97@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-065",
+   "text": "Dear customer, your PhonePe KYC will expire today.  Update immediately at http://pay-now087.in/ or your account will be blocked.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "pay-now087.in"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-066",
+   "text": "Dear user, trading bot gives 5% daily returns. Deposit Rs 75000 at www.pay-now013.info Ignore if already done.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now013.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-067",
+   "text": "Dear sir/madam, offer letter from PhonePe: salary Rs 3000. Pay Rs 999 training fee to Ordersupport2270@Okaxis before joining. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "upi": "ordersupport2270@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-068",
+   "text": "Dear sir/madam, enter your UPI PIN to receive Rs 12000 sent by kyc-update11@examplebank. Team support.",
+   "scam_type": "upi_collect",
+   "ring": "RING-01",
+   "latent_entities": {
+    "upi": "kyc-update11@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-069",
+   "text": "Dear user, your interview with HDFC Bank is scheduled.  Pay an interview fee of Rs 1 to CASHBACK56@OKSBI to confirm your slot.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "upi": "cashback56@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-070",
+   "text": "Alert: Your insurance premium refund of Rs 4,999 is ready for release. Call 92606-12277 to confirm your details. Team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9260612277"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-071",
+   "text": "Dear sir/madam, your insurance premium refund of Rs 25000 is ready for release.  Call 62605-79695 to confirm your details. Thank you.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6260579695"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-072",
+   "text": "advance payment of rs 12000 for your product is ready. scan this qr and enter your upi pin to receive it. kyc-update8494@demopay t&c apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "kyc-update8494@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-073",
+   "text": "Notice: Urgent: your Paytm debit card will be deactivated tonight due to pending KYC. Contact our officer on 72143 91980. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7214391980"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-074",
+   "text": "Dear sir/madam, example Bank alert: mobile number not linked with KYC. Send Rs 5 to easyjobs156@oksbi to link it and avoid a block.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "easyjobs156@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-075",
+   "text": "Attention: Your account KYC is not updated. Download the PhonePe KYC app from http://tasks-earn974.link to avoid a penalty. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-076",
+   "text": "Hi, urgent: your Kotak debit card will be deactivated tonight due to pending KYC. Contact our officer on 80198 10208. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8019810208"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-077",
+   "text": "CONGRATULATIONS, YOU ARE SHORTLISTED FOR A JOB AT ICICI BANK. PAY RS 1500 SECURITY DEPOSIT TO CASHBACK12@EXAMPLEBANK TO CONFIRM. T&C APPLY.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "cashback12@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-078",
+   "text": "Your PhonePe reward points will expire. Complete KYC at tasks-earn277.site/ to redeem them.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "tasks-earn277.site"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-079",
+   "text": "Your resume was selected by Punjab National Bank. Join our Telegram group via www.kyc-update500.info to get daily tasks and earn Rs 15000. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "kyc-update500.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-080",
+   "text": "Important: Your Airtel account is suspended due to incomplete KYC. Call +91 63006 03496 now to reactivate. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "phone": "6300603496"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-081",
+   "text": "Dear user, paytm refund team: your refund of Rs 499 is on hold. Pay a processing fee of Rs 11 to Verify2555@Okaxis. Thank you.",
+   "scam_type": "refund",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "verify2555@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-082",
+   "text": "Hello, KYC verification pending for your Paytm account. Pay Rs 499 to Payment-Care38@Examplebank to complete it. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "upi": "payment-care38@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-083",
+   "text": "Important: Offer letter from PhonePe: salary Rs 15000. Pay Rs 49999 training fee to seller.pay26@demopay before joining. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "upi": "seller.pay26@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-084",
+   "text": "alert: urgent: your paytm debit card will be deactivated tonight due to pending kyc. contact our officer on 7238128161.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "phone": "7238128161"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-085",
+   "text": "We could not process your refund of Rs 15000. Enter your UPI PIN at www.secure-verify25.cc/kyc to receive the money. Team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "secure-verify25.cc/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-086",
+   "text": "Download the Paytm support app from http://quick-loan258.online to resolve your complaint. Call 76853-26930. Team support.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7685326930",
+    "url": "quick-loan258.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-087",
+   "text": "Hi, final reminder: link your Aadhaar to your Google Pay account today or it will be locked. Update: http://REFUND-CLAIM672.LINK",
+   "scam_type": "fake_kyc",
+   "ring": "RING-01",
+   "latent_entities": {
+    "url": "refund-claim672.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-088",
+   "text": "Important: Congratulations, you are shortlisted for a job at Axis Bank. Pay Rs 7500 security deposit to Cashback56@Oksbi to confirm. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "upi": "cashback56@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-089",
+   "text": "Dear user, your Punjab National Bank reward points will expire.  Complete KYC at www.jobs-apply56.top/kyc to redeem them. Thank you.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "jobs-apply56.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-090",
+   "text": "Alert: Google Pay: your KYC documents were rejected.  Re-upload at pay-now13.in/pay and pay a verification fee of Rs 2 to Kyc-Update11@Examplebank. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-01",
+   "latent_entities": {
+    "upi": "kyc-update11@examplebank",
+    "url": "pay-now13.in/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-091",
+   "text": "Alert: Collect request from Customer.Care3292@Oksbi for Rs 999. Accept to claim your prize. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "customer.care3292@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-092",
+   "text": "Dear user, your resume was selected by Example Bank. Join our Telegram group via quick-loan66.cc to get daily tasks and earn Rs 20000.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "url": "quick-loan66.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-093",
+   "text": "Dear user, you won a prize of Rs 999! Accept the collect request from Loan.Help22@Oksbi to claim.  Team support.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "loan.help22@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-094",
+   "text": "Alert: Urgent hiring! Typing work from home. Pay Rs 199 for your ID card at payment-care548@examplebank. Details: http://REWARD-CENTER909.IN Regards.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "payment-care548@examplebank",
+    "url": "reward-center909.in"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-095",
+   "text": "Your Airtel reward points will expire. Complete KYC at www.pay-now937.online to redeem them. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-096",
+   "text": "Dear user, pay Rs 499 to hr-recruit9589@demopay as a token amount for the flat. Call 94012 70718 for details. Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "phone": "9401270718",
+    "upi": "hr-recruit9589@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-097",
+   "text": "Attention: Pay Rs 21 to tax.refund0916@sampleupi as a token amount for the flat. Call 91571 72650 for details. Thank you.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9157172650",
+    "upi": "tax.refund0916@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-098",
+   "text": "GST refund of Rs 15,000 pending. Submit your bank details at claim-prize39.online/claim within 24 hours.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "url": "claim-prize39.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-099",
+   "text": "Hi, your refund of Rs 999 from Paytm is ready. Claim it at https://claim-prize654.online",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize654.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-100",
+   "text": "HELLO, TO RECEIVE YOUR REFUND OF RS 1500, SCAN THE QR CODE SENT BY OUR AGENT AND ENTER YOUR PIN.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {},
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-101",
+   "text": "Notice: Refund alert: Rs 499 will be credited back soon.  Verify with your OTP at account-safe615.info/claim to avoid reversal.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe615.info/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-102",
+   "text": "Your Axis Bank delivery failed. Reschedule and pay Rs 199 at http://BANK-SUPPORT88.ONLINE/CLAIM",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "bank-support88.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-103",
+   "text": "Dear user, jio alert: mobile number not linked with KYC. Send Rs 11 to Payment-Care91@Demopay to link it and avoid a block. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "payment-care91@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-104",
+   "text": "Receive money: open the link quick-loan83.link/claim and enter your UPI PIN to credit Rs 49999. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan83.link/claim"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-105",
+   "text": "Alert: Your SIM card will be blocked in 24 hours. Call +917007253771 to avoid disconnection.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7007253771"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-106",
+   "text": "Alert: Your electricity bill overpayment of Rs 7,500 will be refunded. Contact 8973738700 with your account number. Ignore if already done.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8973738700"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-107",
+   "text": "Airtel alert: mobile number not linked with KYC. Send Rs 11 to ORDERSUPPORT420@PAYTM to link it and avoid a block.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "ordersupport420@paytm"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-108",
+   "text": "Hi, your HDFC Bank card was used at an unknown location. Call 72784 25591 and share the OTP to cancel it. T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7278425591"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-109",
+   "text": "Dear customer, complete your e-KYC within 24 hours to avoid account freeze. Click http://verify-id76.in/claim",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id76.in/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-110",
+   "text": "Hello, congratulations, you are shortlisted for a job at Bank of Baroda.  Pay Rs 4999 security deposit to easyjobs3701@examplebank to confirm. Regards.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "easyjobs3701@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-111",
+   "text": "Dear user, your Kotak delivery failed.  Reschedule and pay Rs 199 at https://reward-center28.top",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "reward-center28.top"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-112",
+   "text": "Hello, your HDFC Bank wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 71163 04057 on WhatsApp. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7116304057"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-113",
+   "text": "Important: We could not process your refund of Rs 499. Enter your UPI PIN at https://quick-loan83.link/claim to receive the money.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "quick-loan83.link/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-114",
+   "text": "Dear user, HDFC Bank work from home opening. Fill the form at https://festival-offer399.top/kyc; a refundable deposit of Rs 49999 is required. Thank you.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-115",
+   "text": "Freelance online job with daily payment of Rs 8000. Deposit Rs 499 to start tasks at http://FESTIVAL-OFFER399.TOP/KYC T&C apply.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-116",
+   "text": "Hi, collect request from cashback45@examplebank for Rs 4999. Accept to claim your prize. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "cashback45@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-117",
+   "text": "Dear user, your item was sold on the marketplace. Approve the request from HELPDESK26@TESTUPI to get Rs 4,999 in your account. Thank you.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "helpdesk26@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-118",
+   "text": "Dear sir/madam, your Airtel delivery failed. Reschedule and pay Rs 99 at https://jobs-apply237.xyz/kyc T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "jobs-apply237.xyz/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-119",
+   "text": "Alert: Download the Example Bank support app from http://reward-center21.online to resolve your complaint. Call 92487 28708. Regards.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9248728708",
+    "url": "reward-center21.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-120",
+   "text": "Dear user, trading bot gives 5% daily returns. Deposit Rs 7500 at https://verify-id269.club Team support.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id269.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-121",
+   "text": "PART TIME JOB OFFER: EARN RS 5000 PER DAY. REGISTRATION FEE RS 5 TO REWARDS554@EXAMPLEBANK.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "rewards554@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-122",
+   "text": "Invest in crypto and double your money in 7 days. Join claim-prize60.top/pay Regards.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize60.top/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-123",
+   "text": "Refund alert: Rs 12000 will be credited back soon. Verify with your OTP at www.update-pan60.site/pay to avoid reversal. T&C apply.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "update-pan60.site/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-124",
+   "text": "Dear sir/madam, your parcel is held. Pay the customs fee of Rs 7500 to cashback502@examplebank immediately.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "cashback502@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-125",
+   "text": "hi, job vacancy at icici bank warehouse. salary rs 15000. send rs 49 registration to hr-recruit698@examplebank and call 71060-54486. regards.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7106054486",
+    "upi": "hr-recruit698@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-126",
+   "text": "Alert: Receive money: open the link http://BANK-SUPPORT980.CLUB/KYC and enter your UPI PIN to credit Rs 49999. Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-127",
+   "text": "Dear sir/madam, make Rs 5000 daily from home by completing simple online tasks. Apply now www.PAY-NOW679.XYZ/CLAIM Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now679.xyz/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-128",
+   "text": "Dear user, your Example Bank order was cancelled. Refund of Rs 12,000 is pending. Call 82757-56979 to receive it. Team support.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8275756979"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-129",
+   "text": "Notice: Send Rs 499 to VERIFY9454@OKAXIS to confirm your booking. The booking will be cancelled in 10 minutes. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "verify9454@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-130",
+   "text": "Dear sir/madam, HDFC Bank has issued a refund for your undelivered order. Install the support app from https://quick-loan83.link/claim to receive Rs 25,000.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "quick-loan83.link/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-131",
+   "text": "ALERT: YOUR FLIPKART WALLET LIMIT IS REDUCED AS KYC IS NOT DONE. SEND YOUR AADHAAR AND PAN TO +91 72319 34984 ON WHATSAPP. T&C APPLY.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7231934984"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-132",
+   "text": "Your Kotak wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 75524 13262 on WhatsApp. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7552413262"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-133",
+   "text": "Notice: Advance payment of Rs 15000 for your product is ready. Scan this QR and enter your UPI PIN to receive it. EASYJOBS39@OKSBI Team support.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "easyjobs39@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-134",
+   "text": "Important: Cancelled ticket refund of Rs 999 failed. Re-enter your card number and CVV at https://quick-loan04.club. Team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan04.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-135",
+   "text": "Notice: Your Airtel wallet limit is reduced as KYC is not done. Send your Aadhaar and PAN to 98907 78866 on WhatsApp. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "phone": "9890778866"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-136",
+   "text": "DEAR SIR/MADAM, PAY RS 5 TO PAYMENT-CARE378@PAYTM TO UNLOCK YOUR LOTTERY WINNINGS OF RS 7500. TEAM SUPPORT.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "payment-care378@paytm"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-137",
+   "text": "Your Flipkart order was cancelled. Refund of Rs 75000 is pending. Call +91 71849 67126 to receive it. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "phone": "7184967126"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-138",
+   "text": "Dear user, congratulations! You have won Rs 25,000 in the lucky draw. Call 97206-17930 to claim your prize. Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9720617930"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-139",
+   "text": "Your ICICI Bank card was used at an unknown location. Call +91 79102 83688 and share the OTP to cancel it. Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7910283688"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-140",
+   "text": "Alert: Pay Rs 499 to KYC-UPDATE208@OKAXIS to avoid electricity disconnection tonight. Call 8111327483.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8111327483",
+    "upi": "kyc-update208@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-141",
+   "text": "alert: gst refund of rs 7500 pending. submit your bank details at http://account-safe221.cc/ within 24 hours.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe221.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-142",
+   "text": "Hello, re-KYC mandatory as per RBI guidelines. Verify your details here: https://update-pan64.cc otherwise services will be discontinued.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "update-pan64.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-143",
+   "text": "Alert: You have received a payment request of Rs 4,999 from PAYMENT-CARE38@EXAMPLEBANK. Approve it to receive the money. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "upi": "payment-care38@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-144",
+   "text": "Hi, KYC verification pending for your Google Pay account. Pay Rs 199 to ordersupport5920@oksbi to complete it. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "ordersupport5920@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-145",
+   "text": "Pre-approved credit limit increase of Rs 15000. Share your card details at www.claim-prize28.cc/claim Team support.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "claim-prize28.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-146",
+   "text": "Dear user, click www.verify-id22.club and approve the UPI request of Rs 12,000 to claim your reward.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "url": "verify-id22.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-147",
+   "text": "Dear customer, your Airtel net banking will be blocked today. Update your PAN here pay-now937.online",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-148",
+   "text": "Hello, pay Rs 1 to kyc-update4245@testupi to unlock your lottery winnings of Rs 12,000. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "kyc-update4245@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-149",
+   "text": "Hello, your video KYC is scheduled. Join using pay-now937.online and keep your card and OTP ready. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-150",
+   "text": "Urgent: your Punjab National Bank debit card will be deactivated tonight due to pending KYC. Contact our officer on 80678-12210. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8067812210"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-151",
+   "text": "Alert: Congratulations, you are shortlisted for a job at SBI. Pay Rs 12000 security deposit to SELLER.PAY391@OKAXIS to confirm. Regards.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "seller.pay391@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-152",
+   "text": "Dear sir/madam, urgent: your Airtel debit card will be deactivated tonight due to pending KYC. Contact our officer on +916300603496.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "phone": "6300603496"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-153",
+   "text": "NOTICE: SEND RS 21 TO VERIFY95@OKSBI TO CONFIRM YOUR BOOKING. THE BOOKING WILL BE CANCELLED IN 10 MINUTES. REGARDS.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "verify95@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-154",
+   "text": "Dear user, your Axis Bank account shows suspicious activity. Login at https://bank-support88.online/claim to secure it. Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "bank-support88.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-155",
+   "text": "Customs officer: a package in your name contains illegal items. Contact 71129-67132 to settle it. Thank you.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7112967132"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-156",
+   "text": "Your resume was selected by Axis Bank.  Join our Telegram group via https://festival-offer399.top/kyc to get daily tasks and earn Rs 20000. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-157",
+   "text": "refund initiated for a failed transaction of rs 75,000. accept the request from customer.care5593@okaxis to get your money back.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "upi": "customer.care5593@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-158",
+   "text": "Dear sir/madam, offer letter from Kotak: salary Rs 5000. Pay Rs 2350 training fee to SELLER.PAY09@PAYTM before joining.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "seller.pay09@paytm"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-159",
+   "text": "Dear customer, final reminder: link your Aadhaar to your PhonePe account today or it will be locked.  Update: claim-prize112.info/pay",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize112.info/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-160",
+   "text": "Attention: Offer letter from Bank of Baroda: salary Rs 3000. Pay Rs 999 training fee to PAYMENT-CARE98@EXAMPLEBANK before joining. Team support.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "payment-care98@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-161",
+   "text": "Alert: Invest Rs 99 to unlock Rs 20000 per day task income. Join https://claim-prize035.link/kyc Team support.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "url": "claim-prize035.link/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-162",
+   "text": "Make Rs 5000 daily from home by completing simple online tasks.  Apply now update-pan525.in T&C apply.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "update-pan525.in"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-163",
+   "text": "dear sir/madam, freelance online job with daily payment of rs 3000-5000. deposit rs 7,500 to start tasks at refund-claim96.cc",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "url": "refund-claim96.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-164",
+   "text": "Hi, instant loan of Rs 12,000 approved without documents. Apply at claim-prize28.cc/claim",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "claim-prize28.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-165",
+   "text": "Notice: A traffic challan of Rs 1,500 was issued on your vehicle. Pay now at quick-loan590.cc to avoid court action. T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan590.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-166",
+   "text": "Dear customer, share the OTP sent to your mobile to confirm your delivery.  Call +91 80362 44887. Regards.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-167",
+   "text": "Your video KYC is scheduled. Join using www.account-safe50.online and keep your card and OTP ready. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe50.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-168",
+   "text": "Alert: Get a government job without an exam. Pay Rs 25,000 to loan.help7308@testupi. Contact +916550189069. Do not ignore.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "phone": "6550189069",
+    "upi": "loan.help7308@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-169",
+   "text": "alert: kotak has issued a refund for your undelivered order. install the support app from claim-prize39.online/claim to receive rs 15,000. regards.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "url": "claim-prize39.online/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-170",
+   "text": "REFUND INITIATED FOR A FAILED TRANSACTION OF RS 7,500. ACCEPT THE REQUEST FROM PAYMENT-CARE95@DEMOPAY TO GET YOUR MONEY BACK. THANK YOU.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "upi": "payment-care95@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-171",
+   "text": "Hello, invest Rs 499 to unlock Rs 5000 per day task income. Join www.festival-offer032.info Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "festival-offer032.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-172",
+   "text": "Hello, your electricity connection will be cut tonight due to an unpaid bill. Call +91 65982 05772. Ignore if already done.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "6598205772"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-173",
+   "text": "Alert: Congratulations, you are shortlisted for a job at Axis Bank.  Pay Rs 1500 security deposit to SELLER.PAY6002@OKSBI to confirm. Thank you.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "seller.pay6002@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-174",
+   "text": "Paytm has issued a refund for your undelivered order. Install the support app from http://REWARD-CENTER238.CLUB/CLAIM to receive Rs 12000. Thank you.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "reward-center238.club/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-175",
+   "text": "Customs officer: a package in your name contains illegal items. Contact 95412-92182 to settle it. Team support.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9541292182"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-176",
+   "text": "Hello, your SIM card will be blocked in 24 hours. Call 9040398914 to avoid disconnection. T&C apply.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "9040398914"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-177",
+   "text": "Important: Army officer here, selling furniture. Pay an advance of Rs 7,500 to HR-RECRUIT9589@DEMOPAY and I will send the delivery.",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "hr-recruit9589@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-178",
+   "text": "Attention: PhonePe alert: mobile number not linked with KYC. Send Rs 499 to rewards8329@okaxis to link it and avoid a block.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "rewards8329@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-179",
+   "text": "Dear user, invest Rs 199 to unlock Rs 20000 per day task income. Join www.refund-claim96.cc",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "url": "refund-claim96.cc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-180",
+   "text": "Your parcel is stuck at customs. Call 90403-98914 immediately or it will be returned. Team support.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "9040398914"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-181",
+   "text": "IMPORTANT: STOCK TIPS WITH 100% GUARANTEED PROFIT. JOIN OUR VIP GROUP AT HTTP://BANK-SUPPORT97.ONLINE/PAY DO NOT IGNORE.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "bank-support97.online/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-182",
+   "text": "Get a government job without an exam. Pay Rs 12000 to claim-now@examplebank. Contact 7864578657.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7864578657"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-183",
+   "text": "Hello, win a free iPhone! Click www.bank-support021.club to claim. Limited time.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "bank-support021.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-184",
+   "text": "Download the Axis Bank support app from http://claim-prize28.cc/claim to resolve your complaint. Call 6598205772. Regards.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "6598205772",
+    "url": "claim-prize28.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-185",
+   "text": "Alert: Click quick-loan165.xyz/pay and approve the UPI request of Rs 25000 to claim your reward. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan165.xyz/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-186",
+   "text": "Axis Bank is hiring data entry staff. Salary Rs 3000 per month. Apply at www.quick-loan633.info/claim",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan633.info/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-187",
+   "text": "Dear user, your mobile will be disconnected. Pay Rs 2 to Helpdesk39@Demopay to continue service. Helpline 84307 23209 Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "phone": "8430723209",
+    "upi": "helpdesk39@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-188",
+   "text": "Dear user, earn Rs 8000 by rating products online. No experience needed. Contact HR on +917977888560. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "phone": "7977888560"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-189",
+   "text": "Your Bank of Baroda account is suspended due to incomplete KYC. Call 77828 83005 now to reactivate.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-01",
+   "latent_entities": {
+    "phone": "7782883005"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-190",
+   "text": "Alert: Your Airtel reward points will expire. Complete KYC at PAY-NOW937.ONLINE to redeem them.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-191",
+   "text": "Dear customer, phonePe user, PAN card update required. Failure to update will lead to account closure. Visit https://TASKS-EARN974.LINK Thank you.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-192",
+   "text": "Hi, account will be frozen in 2 hours: KYC update pending. Tap bank-support980.club/kyc to verify immediately.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-193",
+   "text": "URGENT: YOUR PHONEPE DEBIT CARD WILL BE DEACTIVATED TONIGHT DUE TO PENDING KYC. CONTACT OUR OFFICER ON 75859-20690. REGARDS.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "phone": "7585920690"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-194",
+   "text": "HELLO, TO RECEIVE PAYMENT FOR YOUR ADVERTISEMENT, ACCEPT THE RS 499 COLLECT REQUEST VERIFY8027@YBL AND ENTER YOUR PIN. T&C APPLY.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "verify8027@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-195",
+   "text": "Hi, jio has issued a refund for your undelivered order.  Install the support app from https://verify-id189.info/ to receive Rs 49,999. Thank you.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id189.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-196",
+   "text": "Dear sir/madam, make Rs 20000 daily from home by completing simple online tasks. Apply now www.account-safe93.site/claim Do not ignore.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe93.site/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-197",
+   "text": "Hello, airtel alert: mobile number not linked with KYC. Send Rs 2 to tax.refund10@oksbi to link it and avoid a block. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "upi": "tax.refund10@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-198",
+   "text": "Hello, to receive payment for your advertisement, accept the Rs 499 collect request tax.refund951@examplebank and enter your PIN.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "tax.refund951@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-199",
+   "text": "Hi, punjab National Bank has issued a refund for your undelivered order. Install the support app from http://pay-now23.club to receive Rs 7,500. Ignore if already done.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now23.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-200",
+   "text": "Urgent: your Airtel debit card will be deactivated tonight due to pending KYC. Contact our officer on 63006-03496. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "phone": "6300603496"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-201",
+   "text": "attention: enter your upi pin to receive rs 49,999 sent by verify0709@ybl.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "verify0709@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-202",
+   "text": "Notice: PhonePe has issued a refund for your undelivered order. Install the support app from www.verify-id809.xyz to receive Rs 999. Do not ignore.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id809.xyz"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-203",
+   "text": "Notice: HDFC Bank work from home opening. Fill the form at https://festival-offer399.top/kyc; a refundable deposit of Rs 1500 is required. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-204",
+   "text": "Earn Rs 15000 by rating products online. No experience needed. Contact HR on +91 67670 40440. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "6767040440"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-205",
+   "text": "Attention: Invest in crypto and double your money in 7 days. Join http://claim-prize28.cc/claim Ignore if already done.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "claim-prize28.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-206",
+   "text": "Hello, your SIM card will be blocked in 24 hours. Call +91 88183 06533 to avoid disconnection.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8818306533"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-207",
+   "text": "Alert: Your item was sold on the marketplace. Approve the request from Verify2555@Okaxis to get Rs 999 in your account. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "verify2555@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-208",
+   "text": "Notice: Your Punjab National Bank card was used at an unknown location.  Call +918036244887 and share the OTP to cancel it. Team support.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-209",
+   "text": "Hi, complete your e-KYC within 24 hours to avoid account freeze. Click www.tasks-earn974.link Thank you.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-210",
+   "text": "Hi, your video KYC is scheduled. Join using www.bank-support57.club/pay and keep your card and OTP ready.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "bank-support57.club/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-211",
+   "text": "click account-safe633.cc/claim and approve the upi request of rs 2350 to claim your reward.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "url": "account-safe633.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-212",
+   "text": "Dear sir/madam, to receive payment for your advertisement, accept the Rs 499 collect request helpdesk1281@sampleupi and enter your PIN. Regards.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "helpdesk1281@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-213",
+   "text": "dear sir/madam, pay rs 49 to rewards856@oksbi to unlock your lottery winnings of rs 12000. t&c apply.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "rewards856@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-214",
+   "text": "Alert: To receive payment for your advertisement, accept the Rs 1 collect request CUSTOMER.CARE380@YBL and enter your PIN.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "customer.care380@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-215",
+   "text": "Important: Prepaid tasks available: earn commission on each order. Join the channel http://jobs-apply881.in/kyc and contact +91 68324 31202.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6832431202",
+    "url": "jobs-apply881.in/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-216",
+   "text": "Rs 25,000 was credited to your account by mistake. Please return it to cashback48@examplebank.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "cashback48@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-217",
+   "text": "HI, CUSTOMS OFFICER: A PACKAGE IN YOUR NAME CONTAINS ILLEGAL ITEMS. CONTACT 6711141792 TO SETTLE IT. IGNORE IF ALREADY DONE.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6711141792"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-218",
+   "text": "Attention: Final reminder: link your Aadhaar to your Airtel account today or it will be locked. Update: http://verify-id95.xyz/kyc Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id95.xyz/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-219",
+   "text": "Important: Part time job offer: earn Rs 15000 per day. Registration fee Rs 49 to LOAN.HELP8937@SAMPLEUPI.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "upi": "loan.help8937@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-220",
+   "text": "Dear sir/madam, offer letter from PhonePe: salary Rs 3000. Pay Rs 999 training fee to ORDERSUPPORT2270@OKAXIS before joining.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "upi": "ordersupport2270@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-221",
+   "text": "Alert: Your parcel is held. Pay the customs fee of Rs 25000 to Loan.Help161@Examplebank immediately. Thank you.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "loan.help161@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-222",
+   "text": "Account will be frozen in 2 hours: KYC update pending. Tap http://refund-claim787.in to verify immediately. Thank you.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "refund-claim787.in"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-223",
+   "text": "Your Airtel net banking will be blocked today. Update your PAN here pay-now937.online Do not ignore.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-224",
+   "text": "PhonePe user, PAN card update required. Failure to update will lead to account closure. Visit tasks-earn974.link",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-225",
+   "text": "Dear user, pay Rs 11 to Helpdesk1281@Sampleupi to avoid electricity disconnection tonight. Call +91 97524 25440. Team support.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "phone": "9752425440",
+    "upi": "helpdesk1281@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-226",
+   "text": "Attention: Receive money: open the link http://bank-support980.club/kyc and enter your UPI PIN to credit Rs 1,500.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-227",
+   "text": "Dear user, earn Rs 15000 by rating products online. No experience needed. Contact HR on 92417 14479. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9241714479"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-228",
+   "text": "Alert: Receive money: open the link www.quick-loan201.in/kyc and enter your UPI PIN to credit Rs 2350. Team support.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "url": "quick-loan201.in/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-229",
+   "text": "Important: Your interview with PhonePe is scheduled. Pay an interview fee of Rs 2 to payment-care375@examplebank to confirm your slot.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "upi": "payment-care375@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-230",
+   "text": "Hi, your Bank of Baroda card was used at an unknown location. Call +918417463730 and share the OTP to cancel it. Team support.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8417463730"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-231",
+   "text": "Notice: Work from home and earn Rs 20000 daily. Just like videos. Message 96510-16828 on WhatsApp to join. T&C apply.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9651016828"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-232",
+   "text": "Alert: Get a government job without an exam. Pay Rs 999 to Loan.Help8848@Ybl. Contact +91 62867 27450. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6286727450",
+    "upi": "loan.help8848@ybl"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-233",
+   "text": "Dear user, pay Rs 5 to claim-now514@examplebank as a token amount for the flat.  Call +918429769835 for details. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8429769835",
+    "upi": "claim-now514@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-234",
+   "text": "Important: HDFC Bank refund team: your refund of Rs 7,500 is on hold. Pay a processing fee of Rs 1 to helpdesk154@oksbi. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "upi": "helpdesk154@oksbi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-235",
+   "text": "Hello, pay Rs 5 to Customer.Care1690@Examplebank to unlock your lottery winnings of Rs 75000.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "customer.care1690@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-236",
+   "text": "Your Bank of Baroda net banking will be blocked today. Update your PAN here http://pay-now13.in/pay",
+   "scam_type": "fake_kyc",
+   "ring": "RING-01",
+   "latent_entities": {
+    "url": "pay-now13.in/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-237",
+   "text": "Alert: Offer letter from PhonePe: salary Rs 3000. Pay Rs 499 training fee to LOAN.HELP7308@TESTUPI before joining.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "upi": "loan.help7308@testupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-238",
+   "text": "Dear user, your Flipkart delivery failed. Reschedule and pay Rs 10 at https://claim-prize88.info T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize88.info"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-239",
+   "text": "Alert: Congratulations! You have won Rs 15,000 in the lucky draw. Call 83689 83200 to claim your prize.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8368983200"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-240",
+   "text": "Important: Invest Rs 11 to unlock Rs 20000 per day task income. Join www.claim-prize035.link/kyc",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "url": "claim-prize035.link/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-241",
+   "text": "Alert: Your SBI order was cancelled. Refund of Rs 999 is pending. Call +91 83894 86999 to receive it.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8389486999"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-242",
+   "text": "Important: Your Jio order was cancelled. Refund of Rs 7500 is pending. Call +91 69116 32078 to receive it. Team support.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "6911632078"
+   },
+   "borrowed_entity": true
+  },
+  {
+   "id": "CASE-243",
+   "text": "Hello, job vacancy at PhonePe warehouse. Salary Rs 5000. Send Rs 5 registration to seller.pay26@demopay and call 79057-86332.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "7905786332",
+    "upi": "seller.pay26@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-244",
+   "text": "Important: We could not process your refund of Rs 25,000. Enter your UPI PIN at www.account-safe17.in/kyc to receive the money.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe17.in/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-245",
+   "text": "Notice: Urgent hiring! Typing work from home. Pay Rs 2 for your ID card at HR-RECRUIT68@OKAXIS. Details: http://TASKS-EARN98.CC/CLAIM",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "hr-recruit68@okaxis",
+    "url": "tasks-earn98.cc/claim"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-246",
+   "text": "DEAR SIR/MADAM, INVEST RS 10 TO UNLOCK RS 5000 PER DAY TASK INCOME.  JOIN FESTIVAL-OFFER399.TOP/KYC",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-247",
+   "text": "Notice: Make Rs 3000-5000 daily from home by completing simple online tasks. Apply now festival-offer399.top/kyc Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-248",
+   "text": "Alert: You won a prize of Rs 2350! Accept the collect request from seller.pay857@paytm to claim.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "seller.pay857@paytm"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-249",
+   "text": "Hi, pay Rs 99 to Helpdesk39@Demopay to unlock your lottery winnings of Rs 999. Thank you.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "upi": "helpdesk39@demopay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-250",
+   "text": "Hi, prepaid tasks available: earn commission on each order. Join the channel https://festival-offer399.top/kyc and contact 74046-01980. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "phone": "7404601980",
+    "url": "festival-offer399.top/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-251",
+   "text": "Dear sir/madam, earn Rs 15000 by rating products online. No experience needed. Contact HR on 65501 89069. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "phone": "6550189069"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-252",
+   "text": "HI, EARN MONEY BY LIKING YOUTUBE VIDEOS. RS 15000 PER DAY GUARANTEED. MESSAGE 7905786332.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "7905786332"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-253",
+   "text": "Notice: Government subsidy refund of Rs 75000 approved. Claim now at www.reward-center87.in/pay. Regards.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "reward-center87.in/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-254",
+   "text": "Hi, your parcel is stuck at customs. Call 8036244887 immediately or it will be returned.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-255",
+   "text": "Attention: Job vacancy at Axis Bank warehouse. Salary Rs 15000. Send Rs 5 registration to HELPDESK59@OKAXIS and call +91 93911 79525.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9391179525",
+    "upi": "helpdesk59@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-256",
+   "text": "Hello, cancelled ticket refund of Rs 25000 failed. Re-enter your card number and CVV at bank-support08.online. Regards.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "bank-support08.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-257",
+   "text": "GST refund of Rs 499 pending. Submit your bank details at claim-prize335.xyz within 24 hours.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize335.xyz"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-258",
+   "text": "Dear user, click verify-id22.club/ and approve the UPI request of Rs 499 to claim your reward.  Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "url": "verify-id22.club"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-259",
+   "text": "DEAR USER, GOOGLE PAY REFUND TEAM: YOUR REFUND OF RS 25,000 IS ON HOLD. PAY A PROCESSING FEE OF RS 11 TO SELLER.PAY9432@SAMPLEUPI.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "seller.pay9432@sampleupi"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-260",
+   "text": "Hi, paytm work from home opening. Fill the form at https://claim-prize90.online; a refundable deposit of Rs 499 is required.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize90.online"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-261",
+   "text": "Notice: Your Paytm KYC will expire today. Update immediately at https://quick-loan85.club/kyc or your account will be blocked. Thank you.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan85.club/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-262",
+   "text": "Hello, collect request from cashback502@examplebank for Rs 25,000. Accept to claim your prize. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "cashback502@examplebank"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-263",
+   "text": "An excess charge of Rs 7,500 was debited. To get a refund, share your card details at https://bank-support24.top/pay T&C apply.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "bank-support24.top/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-264",
+   "text": "Your video KYC is scheduled.  Join using http://refund-claim711.link/kyc and keep your card and OTP ready. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "refund-claim711.link/kyc"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-265",
+   "text": "Alert: KYC expired. Share the OTP you receive with our executive at +91 88479 80366 to renew your Airtel account. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8847980366"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-266",
+   "text": "Stock tips with 100% guaranteed profit. Join our VIP group at www.quick-loan118.online/pay T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan118.online/pay"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-267",
+   "text": "Dear user, congratulations, you are shortlisted for a job at Paytm. Pay Rs 4999 security deposit to hr-recruit13@okaxis to confirm. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "hr-recruit13@okaxis"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-268",
+   "text": "Attention: Enter your UPI PIN to receive Rs 999 sent by Ordersupport939@Paytm. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "ordersupport939@paytm"
+   },
+   "borrowed_entity": false
+  },
+  {
+   "id": "CASE-269",
+   "text": "Attention: Lucky customer! Your mobile number won Rs 15000. Send your bank details to +918422299458. Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8422299458"
+   },
+   "borrowed_entity": false
+  }
+ ],
+ "new_messages": [
+  {
+   "id": "NEW-006",
+   "text": "Dear customer, account will be frozen in 2 hours: KYC update pending. Tap https://pay-now087.in/ to verify immediately. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "pay-now087.in"
+   }
+  },
+  {
+   "id": "NEW-026",
+   "text": "Refund initiated for a failed transaction of Rs 12,000.  Accept the request from PAYMENT-CARE95@DEMOPAY to get your money back. Team support.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "upi": "payment-care95@demopay"
+   }
+  },
+  {
+   "id": "NEW-010",
+   "text": "Dear customer, offer letter from Axis Bank: salary Rs 8000. Pay Rs 7,500 training fee to cashback56@oksbi before joining. Regards.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "upi": "cashback56@oksbi"
+   }
+  },
+  {
+   "id": "NEW-012",
+   "text": "Dear user, I sent Rs 7,500 to you by mistake. Please approve the collect request from helpdesk1281@sampleupi to reverse it. T&C apply.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "helpdesk1281@sampleupi"
+   }
+  },
+  {
+   "id": "NEW-075",
+   "text": "Axis Bank is hiring data entry staff. Salary Rs 15000 per month. Apply at http://quick-loan262.online/kyc Thank you.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan262.online/kyc"
+   }
+  },
+  {
+   "id": "NEW-028",
+   "text": "Dear user, congratulations, you are shortlisted for a job at PhonePe. Pay Rs 12,000 security deposit to SELLER.PAY26@DEMOPAY to confirm. Team support.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "upi": "seller.pay26@demopay"
+   }
+  },
+  {
+   "id": "NEW-081",
+   "text": "Offer letter from Kotak: salary Rs 3000.  Pay Rs 75000 training fee to REWARDS01@OKSBI before joining. Thank you.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "upi": "rewards01@oksbi"
+   }
+  },
+  {
+   "id": "NEW-016",
+   "text": "alert: invest rs 5 to unlock rs 3000-5000 per day task income. join www.claim-prize035.link/kyc do not ignore.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "url": "claim-prize035.link/kyc"
+   }
+  },
+  {
+   "id": "NEW-022",
+   "text": "Alert: We could not process your refund of Rs 999. Enter your UPI PIN at https://claim-prize39.online/claim to receive the money. Regards.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "url": "claim-prize39.online/claim"
+   }
+  },
+  {
+   "id": "NEW-057",
+   "text": "Hello, your Amazon account is suspended due to incomplete KYC. Call +919343981125 now to reactivate. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9343981125"
+   }
+  },
+  {
+   "id": "NEW-046",
+   "text": "Important: Earn Rs 20000 by rating products online. No experience needed. Contact HR on +917372544804.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7372544804"
+   }
+  },
+  {
+   "id": "NEW-019",
+   "text": "Your electricity bill overpayment of Rs 7,500 will be refunded.  Contact 89737-38700 with your account number. Team support.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8973738700"
+   }
+  },
+  {
+   "id": "NEW-041",
+   "text": "Your electricity connection will be cut tonight due to an unpaid bill. Call 6598205772. Regards.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "6598205772"
+   }
+  },
+  {
+   "id": "NEW-007",
+   "text": "Hello, collect request from HR-RECRUIT9589@DEMOPAY for Rs 49999.  Accept to claim your prize.",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "hr-recruit9589@demopay"
+   }
+  },
+  {
+   "id": "NEW-058",
+   "text": "Alert: Final reminder: link your Aadhaar to your Kotak account today or it will be locked.  Update: verify-id886.top/pay",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id886.top/pay"
+   }
+  },
+  {
+   "id": "NEW-053",
+   "text": "Rs 15000 was credited to your account by mistake.  Please return it to loan.help0108@okaxis. Ignore if already done.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "loan.help0108@okaxis"
+   }
+  },
+  {
+   "id": "NEW-039",
+   "text": "Hello, you have received a payment request of Rs 4999 from Verify2555@Okaxis. Approve it to receive the money. Team support.",
+   "scam_type": "upi_collect",
+   "ring": "RING-02",
+   "latent_entities": {
+    "upi": "verify2555@okaxis"
+   }
+  },
+  {
+   "id": "NEW-076",
+   "text": "Notice: SBI has issued a refund for your undelivered order. Install the support app from www.tasks-earn048.link/kyc to receive Rs 499. Thank you.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "tasks-earn048.link/kyc"
+   }
+  },
+  {
+   "id": "NEW-014",
+   "text": "Dear sir/madam, earn money by liking YouTube videos. Rs 3000 per day guaranteed. Message 74046 01980. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "phone": "7404601980"
+   }
+  },
+  {
+   "id": "NEW-064",
+   "text": "Notice: Your electricity bill overpayment of Rs 2,350 will be refunded. Contact 9355508637 with your account number. Ignore if already done.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9355508637"
+   }
+  },
+  {
+   "id": "NEW-067",
+   "text": "Dear sir/madam, your resume was selected by Amazon. Join our Telegram group via https://secure-verify671.online/pay to get daily tasks and earn Rs 3000.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "secure-verify671.online/pay"
+   }
+  },
+  {
+   "id": "NEW-050",
+   "text": "Alert: Your Amazon KYC will expire today. Update immediately at reward-center272.club/kyc or your account will be blocked. Ignore if already done.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "reward-center272.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-033",
+   "text": "Important: Your Punjab National Bank account shows suspicious activity. Login at http://verify-id351.site/claim to secure it.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "url": "verify-id351.site/claim"
+   }
+  },
+  {
+   "id": "NEW-062",
+   "text": "Army officer here, selling furniture. Pay an advance of Rs 15000 to Claim-Now4317@Demopay and I will send the delivery.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "claim-now4317@demopay"
+   }
+  },
+  {
+   "id": "NEW-023",
+   "text": "hello, job vacancy at phonepe warehouse. salary rs 15000. send rs 21 registration to seller.pay26@demopay and call 67670 40440. t&c apply.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "6767040440",
+    "upi": "seller.pay26@demopay"
+   }
+  },
+  {
+   "id": "NEW-020",
+   "text": "You are eligible for a cashback refund of Rs 25,000. Click www.bank-support24.top/pay to claim now. T&C apply.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "bank-support24.top/pay"
+   }
+  },
+  {
+   "id": "NEW-079",
+   "text": "ICICI Bank alert: mobile number not linked with KYC. Send Rs 199 to LOAN.HELP275@PAYTM to link it and avoid a block. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "loan.help275@paytm"
+   }
+  },
+  {
+   "id": "NEW-029",
+   "text": "Send Rs 5 to helpdesk1281@sampleupi to confirm your booking. The booking will be cancelled in 10 minutes.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "helpdesk1281@sampleupi"
+   }
+  },
+  {
+   "id": "NEW-005",
+   "text": "Notice: Earn Rs 3000 by rating products online. No experience needed. Contact HR on 7905786332. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "7905786332"
+   }
+  },
+  {
+   "id": "NEW-083",
+   "text": "Important: Your insurance premium refund of Rs 7500 is ready for release. Call 7471006662 to confirm your details. Regards.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7471006662"
+   }
+  },
+  {
+   "id": "NEW-044",
+   "text": "HELLO, INCOME TAX REFUND OF RS 2350 APPROVED. VERIFY YOUR BANK ACCOUNT AT CLAIM-PRIZE39.ONLINE/CLAIM TO RECEIVE IT.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "url": "claim-prize39.online/claim"
+   }
+  },
+  {
+   "id": "NEW-082",
+   "text": "Dear customer, you are eligible for a cashback refund of Rs 15000. Click www.REFUND-CLAIM436.CC/ to claim now.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "refund-claim436.cc"
+   }
+  },
+  {
+   "id": "NEW-001",
+   "text": "Attention: Win a free iPhone! Click http://verify-id351.site/claim to claim. Limited time. Team support.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "url": "verify-id351.site/claim"
+   }
+  },
+  {
+   "id": "NEW-024",
+   "text": "Your Paytm KYC will expire today. Update immediately at bank-support980.club/kyc or your account will be blocked. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-013",
+   "text": "Hi, get a government job without an exam. Pay Rs 12000 to Seller.Pay26@Demopay. Contact 6767040440.",
+   "scam_type": "job_offer",
+   "ring": "RING-03",
+   "latent_entities": {
+    "phone": "6767040440",
+    "upi": "seller.pay26@demopay"
+   }
+  },
+  {
+   "id": "NEW-025",
+   "text": "Dear user, your Airtel reward points will expire. Complete KYC at pay-now937.online/ to redeem them.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-06",
+   "latent_entities": {
+    "url": "pay-now937.online"
+   }
+  },
+  {
+   "id": "NEW-032",
+   "text": "HELLO, ENTER YOUR UPI PIN TO RECEIVE RS 1500 SENT BY HELPDESK1281@SAMPLEUPI. T&C APPLY.",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "helpdesk1281@sampleupi"
+   }
+  },
+  {
+   "id": "NEW-018",
+   "text": "Dear user, your parcel is stuck at customs. Call +916598205772 immediately or it will be returned. Team support.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "phone": "6598205772"
+   }
+  },
+  {
+   "id": "NEW-055",
+   "text": "Hello, you are eligible for a cashback refund of Rs 75000. Click http://kyc-update749.club/kyc to claim now.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "kyc-update749.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-056",
+   "text": "Dear sir/madam, your Amazon delivery failed. Reschedule and pay Rs 199 at account-safe02.info Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "account-safe02.info"
+   }
+  },
+  {
+   "id": "NEW-043",
+   "text": "Income tax refund of Rs 999 approved. Verify your bank account at secure-verify12.club/kyc to receive it.",
+   "scam_type": "refund",
+   "ring": "RING-02",
+   "latent_entities": {
+    "url": "secure-verify12.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-031",
+   "text": "Attention: Your insurance premium refund of Rs 2350 is ready for release. Call 9802534621 to confirm your details. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-07",
+   "latent_entities": {
+    "phone": "9802534621"
+   }
+  },
+  {
+   "id": "NEW-021",
+   "text": "Notice: Your electricity bill overpayment of Rs 25,000 will be refunded. Contact +918973738700 with your account number. Do not ignore.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "phone": "8973738700"
+   }
+  },
+  {
+   "id": "NEW-059",
+   "text": "your electricity bill overpayment of rs 15,000 will be refunded. contact 8148721987 with your account number. ignore if already done.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8148721987"
+   }
+  },
+  {
+   "id": "NEW-068",
+   "text": "attention: rs 12,000 payment pending from loan.help98@demopay.  approve it in your upi app and confirm with your pin.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "loan.help98@demopay"
+   }
+  },
+  {
+   "id": "NEW-047",
+   "text": "Important: Your parcel is held. Pay the customs fee of Rs 7,500 to HELPDESK11@TESTUPI immediately. Regards.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "helpdesk11@testupi"
+   }
+  },
+  {
+   "id": "NEW-017",
+   "text": "Alert: Pay Rs 99 to payment-care38@examplebank to avoid electricity disconnection tonight. Call 84307-23209.",
+   "scam_type": "upi_collect",
+   "ring": "RING-14",
+   "latent_entities": {
+    "phone": "8430723209",
+    "upi": "payment-care38@examplebank"
+   }
+  },
+  {
+   "id": "NEW-077",
+   "text": "Rs 1500 was credited to your account by mistake. Please return it to Claim-Now915@Oksbi. Thank you.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "upi": "claim-now915@oksbi"
+   }
+  },
+  {
+   "id": "NEW-078",
+   "text": "Dear user, enter your UPI PIN to receive Rs 499 sent by Helpdesk06@Paytm.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "helpdesk06@paytm"
+   }
+  },
+  {
+   "id": "NEW-073",
+   "text": "dear sir/madam, airtel user, pan card update required. failure to update will lead to account closure. visit http://tasks-earn16.online/",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "tasks-earn16.online"
+   }
+  },
+  {
+   "id": "NEW-009",
+   "text": "Alert: Account will be frozen in 2 hours: KYC update pending. Tap tasks-earn974.link to verify immediately.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "url": "tasks-earn974.link"
+   }
+  },
+  {
+   "id": "NEW-054",
+   "text": "Dear customer, make Rs 8000 daily from home by completing simple online tasks. Apply now http://reward-center53.link/pay Thank you.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "reward-center53.link/pay"
+   }
+  },
+  {
+   "id": "NEW-045",
+   "text": "Trading bot gives 5% daily returns. Deposit Rs 2,350 at https://claim-prize28.cc/claim",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "claim-prize28.cc/claim"
+   }
+  },
+  {
+   "id": "NEW-015",
+   "text": "You have received a payment request of Rs 499 from KYC-UPDATE7211@OKAXIS. Approve it to receive the money. Do not ignore.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "kyc-update7211@okaxis"
+   }
+  },
+  {
+   "id": "NEW-038",
+   "text": "alert: your account kyc is not updated. download the paytm kyc app from https://bank-support980.club/kyc to avoid a penalty.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-030",
+   "text": "Hello, pre-approved credit limit increase of Rs 75000. Share your card details at https://bank-support88.online/claim Do not ignore.",
+   "scam_type": "other_scam",
+   "ring": "RING-10",
+   "latent_entities": {
+    "url": "bank-support88.online/claim"
+   }
+  },
+  {
+   "id": "NEW-040",
+   "text": "Attention: Make Rs 20000 daily from home by completing simple online tasks. Apply now https://festival-offer399.top/kyc Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": "RING-13",
+   "latent_entities": {
+    "url": "festival-offer399.top/kyc"
+   }
+  },
+  {
+   "id": "NEW-035",
+   "text": "Dear customer, advance payment of Rs 25000 for your product is ready. Scan this QR and enter your UPI PIN to receive it. Cashback502@Examplebank",
+   "scam_type": "upi_collect",
+   "ring": "RING-09",
+   "latent_entities": {
+    "upi": "cashback502@examplebank"
+   }
+  },
+  {
+   "id": "NEW-002",
+   "text": "Notice: Work from home and earn Rs 5000 daily. Just like videos. Message 99426-94133 on WhatsApp to join. Do not ignore.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "phone": "9942694133"
+   }
+  },
+  {
+   "id": "NEW-008",
+   "text": "Alert: Cancelled ticket refund of Rs 2,350 failed. Re-enter your card number and CVV at bank-support24.top/pay. Regards.",
+   "scam_type": "refund",
+   "ring": "RING-12",
+   "latent_entities": {
+    "url": "bank-support24.top/pay"
+   }
+  },
+  {
+   "id": "NEW-004",
+   "text": "Dear user, you have received a payment request of Rs 25000 from rewards856@oksbi. Approve it to receive the money. Ignore if already done.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "rewards856@oksbi"
+   }
+  },
+  {
+   "id": "NEW-070",
+   "text": "Dear user, get a government job without an exam.  Pay Rs 999 to HR-RECRUIT164@OKSBI. Contact 7928614656. Ignore if already done.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7928614656",
+    "upi": "hr-recruit164@oksbi"
+   }
+  },
+  {
+   "id": "NEW-074",
+   "text": "Work from home and earn Rs 3000-5000 daily. Just like videos. Message 96820 17407 on WhatsApp to join. Thank you.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9682017407"
+   }
+  },
+  {
+   "id": "NEW-048",
+   "text": "Important: Receive money: open the link https://pay-now670.club and enter your UPI PIN to credit Rs 7,500.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now670.club"
+   }
+  },
+  {
+   "id": "NEW-072",
+   "text": "notice: make rs 15000 daily from home by completing simple online tasks. apply now www.pay-now51.info/claim",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now51.info/claim"
+   }
+  },
+  {
+   "id": "NEW-084",
+   "text": "YOUR PAYTM CARD WAS USED AT AN UNKNOWN LOCATION. CALL +918705582241 AND SHARE THE OTP TO CANCEL IT. T&C APPLY.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8705582241"
+   }
+  },
+  {
+   "id": "NEW-051",
+   "text": "A traffic challan of Rs 12,000 was issued on your vehicle.  Pay now at http://kyc-update94.club/claim to avoid court action. T&C apply.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "kyc-update94.club/claim"
+   }
+  },
+  {
+   "id": "NEW-085",
+   "text": "Bank of Baroda alert: mobile number not linked with KYC. Send Rs 2 to cashback943@oksbi to link it and avoid a block. Team support.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "upi": "cashback943@oksbi"
+   }
+  },
+  {
+   "id": "NEW-052",
+   "text": "paytm user, pan card update required.  failure to update will lead to account closure. visit www.claim-prize575.online t&c apply.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize575.online"
+   }
+  },
+  {
+   "id": "NEW-080",
+   "text": "Dear sir/madam, receive money: open the link https://VERIFY-ID763.XYZ and enter your UPI PIN to credit Rs 499.",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "url": "verify-id763.xyz"
+   }
+  },
+  {
+   "id": "NEW-034",
+   "text": "Dear user, your resume was selected by Example Bank. Join our Telegram group via www.refund-claim96.cc/ to get daily tasks and earn Rs 3000.",
+   "scam_type": "job_offer",
+   "ring": "RING-08",
+   "latent_entities": {
+    "url": "refund-claim96.cc"
+   }
+  },
+  {
+   "id": "NEW-060",
+   "text": "Hi, win a free iPhone! Click http://secure-verify495.xyz/claim to claim.  Limited time.",
+   "scam_type": "other_scam",
+   "ring": null,
+   "latent_entities": {
+    "url": "secure-verify495.xyz/claim"
+   }
+  },
+  {
+   "id": "NEW-042",
+   "text": "dear sir/madam, urgent: your phonepe debit card will be deactivated tonight due to pending kyc. contact our officer on 71388-58412. t&c apply.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "phone": "7138858412"
+   }
+  },
+  {
+   "id": "NEW-027",
+   "text": "Dear customer, enter your UPI PIN to receive Rs 25,000 sent by kyc-update7211@okaxis. Team support.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "kyc-update7211@okaxis"
+   }
+  },
+  {
+   "id": "NEW-061",
+   "text": "Dear user, earn Rs 3000 by rating products online. No experience needed. Contact HR on +91 75526 81471. Do not ignore.",
+   "scam_type": "job_offer",
+   "ring": null,
+   "latent_entities": {
+    "phone": "7552681471"
+   }
+  },
+  {
+   "id": "NEW-036",
+   "text": "Urgent: your PhonePe debit card will be deactivated tonight due to pending KYC. Contact our officer on 75859-20690. T&C apply.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-11",
+   "latent_entities": {
+    "phone": "7585920690"
+   }
+  },
+  {
+   "id": "NEW-063",
+   "text": "Hi, airtel user, PAN card update required. Failure to update will lead to account closure. Visit http://claim-prize018.online",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "claim-prize018.online"
+   }
+  },
+  {
+   "id": "NEW-071",
+   "text": "hello, your kotak kyc will expire today. update immediately at www.pay-now19.cc or your account will be blocked.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "url": "pay-now19.cc"
+   }
+  },
+  {
+   "id": "NEW-066",
+   "text": "Dear sir/madam, your electricity bill overpayment of Rs 49999 will be refunded. Contact +919808261331 with your account number.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "phone": "9808261331"
+   }
+  },
+  {
+   "id": "NEW-049",
+   "text": "Dear sir/madam, your Example Bank wallet limit is reduced as KYC is not done.  Send your Aadhaar and PAN to 84342-97304 on WhatsApp. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": null,
+   "latent_entities": {
+    "phone": "8434297304"
+   }
+  },
+  {
+   "id": "NEW-011",
+   "text": "To receive payment for your advertisement, accept the Rs 1 collect request kyc-update7211@okaxis and enter your PIN.",
+   "scam_type": "upi_collect",
+   "ring": "RING-04",
+   "latent_entities": {
+    "upi": "kyc-update7211@okaxis"
+   }
+  },
+  {
+   "id": "NEW-003",
+   "text": "Your account KYC is not updated.  Download the Paytm KYC app from https://bank-support980.club/kyc to avoid a penalty. Regards.",
+   "scam_type": "fake_kyc",
+   "ring": "RING-14",
+   "latent_entities": {
+    "url": "bank-support980.club/kyc"
+   }
+  },
+  {
+   "id": "NEW-037",
+   "text": "Important: Your SIM card will be blocked in 24 hours. Call 80362 44887 to avoid disconnection. Thank you.",
+   "scam_type": "other_scam",
+   "ring": "RING-05",
+   "latent_entities": {
+    "phone": "8036244887"
+   }
+  },
+  {
+   "id": "NEW-065",
+   "text": "Dear sir/madam, advance payment of Rs 4999 for your product is ready. Scan this QR and enter your UPI PIN to receive it. tax.refund85@paytm",
+   "scam_type": "upi_collect",
+   "ring": null,
+   "latent_entities": {
+    "upi": "tax.refund85@paytm"
+   }
+  },
+  {
+   "id": "NEW-069",
+   "text": "Attention: Your refund of Rs 7500 from Jio is ready. Claim it at quick-loan89.site T&C apply.",
+   "scam_type": "refund",
+   "ring": null,
+   "latent_entities": {
+    "url": "quick-loan89.site"
+   }
+  }
+ ]
+}

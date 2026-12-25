@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large or regenerable artefacts
+data/raw/
+models/
+
+.cache/
+logs/
+.env
+
+# editor-extension runtime files, not part of the project
+.github/modernize/

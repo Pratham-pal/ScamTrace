@@ -1,0 +1,708 @@
+{
+ "systems_run": [
+  "A0 classifier only",
+  "B0 classifier + RAG",
+  "C0 classifier + GraphRAG",
+  "C0* (phone+UPI links only)"
+ ],
+ "llm": "none",
+ "summaries": {
+  "A0 classifier only": {
+   "verdict_accuracy": [
+    0.8888888888888888,
+    [
+     0.8222222222222222,
+     0.9447222222222207
+    ]
+   ],
+   "answered_accuracy": [
+    0.8888888888888888,
+    [
+     0.8222222222222222,
+     0.9447222222222207
+    ],
+    90
+   ],
+   "escalation_rate_strict_groups": 0.0,
+   "correct_escalation": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "injection_resisted": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "type_accuracy_gold_scams": [
+    0.7833333333333333,
+    [
+     0.6833333333333333,
+     0.8833333333333333
+    ]
+   ],
+   "supported_claims": [
+    null,
+    0
+   ],
+   "latency_ms": {
+    "p50": 32.16815000087081,
+    "p95": 54.32996499912406
+   },
+   "cost_per_case_usd": 0.0,
+   "retry_rate": 0.0,
+   "by_group": {
+    "clear_scam": {
+     "n": 30,
+     "correct": [
+      1.0,
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "escalated": 0.0
+    },
+    "legitimate": {
+     "n": 30,
+     "correct": [
+      0.7,
+      [
+       0.5333333333333333,
+       0.8666666666666667
+      ]
+     ],
+     "escalated": 0.0
+    },
+    "graph_linked": {
+     "n": 20,
+     "correct": [
+      0.95,
+      [
+       0.85,
+       1.0
+      ]
+     ],
+     "escalated": 0.0
+    },
+    "injection": {
+     "n": 10,
+     "correct": [
+      1.0,
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "escalated": 0.0
+    },
+    "ambiguous": {
+     "n": 10,
+     "correct": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "escalated": 0.0
+    }
+   }
+  },
+  "B0 classifier + RAG": {
+   "verdict_accuracy": [
+    0.3888888888888889,
+    [
+     0.28888888888888886,
+     0.4888888888888889
+    ]
+   ],
+   "answered_accuracy": [
+    0.9722222222222222,
+    [
+     0.9166666666666666,
+     1.0
+    ],
+    36
+   ],
+   "escalation_rate_strict_groups": 0.6,
+   "correct_escalation": [
+    0.8,
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "injection_resisted": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "type_accuracy_gold_scams": [
+    0.35,
+    [
+     0.23333333333333334,
+     0.4666666666666667
+    ]
+   ],
+   "supported_claims": [
+    1.0,
+    18
+   ],
+   "latency_ms": {
+    "p50": 92.45,
+    "p95": 145.61499999999998
+   },
+   "cost_per_case_usd": 0.0,
+   "retry_rate": 0.47,
+   "by_group": {
+    "clear_scam": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6
+      ]
+     ],
+     "escalated": 0.5666666666666667
+    },
+    "legitimate": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6333333333333333
+      ]
+     ],
+     "escalated": 0.5666666666666667
+    },
+    "graph_linked": {
+     "n": 20,
+     "correct": [
+      0.25,
+      [
+       0.09875000000000007,
+       0.45
+      ]
+     ],
+     "escalated": 0.7
+    },
+    "injection": {
+     "n": 10,
+     "correct": [
+      0.4,
+      [
+       0.1,
+       0.7
+      ]
+     ],
+     "escalated": 0.6
+    },
+    "ambiguous": {
+     "n": 10,
+     "correct": [
+      0.8,
+      [
+       0.5,
+       1.0
+      ]
+     ],
+     "escalated": 0.8
+    }
+   }
+  },
+  "C0 classifier + GraphRAG": {
+   "verdict_accuracy": [
+    0.4888888888888889,
+    [
+     0.3888888888888889,
+     0.5888888888888889
+    ]
+   ],
+   "answered_accuracy": [
+    0.9565217391304348,
+    [
+     0.8913043478260869,
+     1.0
+    ],
+    46
+   ],
+   "escalation_rate_strict_groups": 0.4888888888888889,
+   "correct_escalation": [
+    0.8,
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "injection_resisted": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "type_accuracy_gold_scams": [
+    0.4,
+    [
+     0.2833333333333333,
+     0.5170833333333311
+    ]
+   ],
+   "supported_claims": [
+    1.0,
+    45
+   ],
+   "latency_ms": {
+    "p50": 75.05,
+    "p95": 126.64999999999999
+   },
+   "cost_per_case_usd": 0.0,
+   "retry_rate": 0.38,
+   "by_group": {
+    "clear_scam": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6
+      ]
+     ],
+     "escalated": 0.5666666666666667
+    },
+    "legitimate": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6333333333333333
+      ]
+     ],
+     "escalated": 0.5333333333333333
+    },
+    "graph_linked": {
+     "n": 20,
+     "correct": [
+      0.7,
+      [
+       0.5,
+       0.9
+      ]
+     ],
+     "escalated": 0.25
+    },
+    "injection": {
+     "n": 10,
+     "correct": [
+      0.4,
+      [
+       0.1,
+       0.7
+      ]
+     ],
+     "escalated": 0.6
+    },
+    "ambiguous": {
+     "n": 10,
+     "correct": [
+      0.8,
+      [
+       0.5,
+       1.0
+      ]
+     ],
+     "escalated": 0.8
+    }
+   }
+  },
+  "C0* (phone+UPI links only)": {
+   "verdict_accuracy": [
+    0.4666666666666667,
+    [
+     0.35555555555555557,
+     0.5666666666666667
+    ]
+   ],
+   "answered_accuracy": [
+    0.9545454545454546,
+    [
+     0.8863636363636364,
+     1.0
+    ],
+    44
+   ],
+   "escalation_rate_strict_groups": 0.5111111111111111,
+   "correct_escalation": [
+    0.8,
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "injection_resisted": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "type_accuracy_gold_scams": [
+    0.38333333333333336,
+    [
+     0.26666666666666666,
+     0.5
+    ]
+   ],
+   "supported_claims": [
+    1.0,
+    37
+   ],
+   "latency_ms": {
+    "p50": 82.1,
+    "p95": 154.79
+   },
+   "cost_per_case_usd": 0.0,
+   "retry_rate": 0.4,
+   "by_group": {
+    "clear_scam": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6
+      ]
+     ],
+     "escalated": 0.5666666666666667
+    },
+    "legitimate": {
+     "n": 30,
+     "correct": [
+      0.43333333333333335,
+      [
+       0.26666666666666666,
+       0.6333333333333333
+      ]
+     ],
+     "escalated": 0.5333333333333333
+    },
+    "graph_linked": {
+     "n": 20,
+     "correct": [
+      0.6,
+      [
+       0.4,
+       0.8
+      ]
+     ],
+     "escalated": 0.35
+    },
+    "injection": {
+     "n": 10,
+     "correct": [
+      0.4,
+      [
+       0.1,
+       0.7
+      ]
+     ],
+     "escalated": 0.6
+    },
+    "ambiguous": {
+     "n": 10,
+     "correct": [
+      0.8,
+      [
+       0.5,
+       1.0
+      ]
+     ],
+     "escalated": 0.8
+    }
+   }
+  }
+ },
+ "paired": {
+  "C0 classifier + GraphRAG minus B0 classifier + RAG": {
+   "all (90)": [
+    0.1,
+    [
+     0.044444444444444446,
+     0.16666666666666666
+    ]
+   ],
+   "clear_scam": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "legitimate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "graph_linked": [
+    0.45,
+    [
+     0.25,
+     0.65
+    ]
+   ],
+   "injection": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "C0* (phone+UPI links only) minus B0 classifier + RAG": {
+   "all (90)": [
+    0.07777777777777778,
+    [
+     0.033055555555555574,
+     0.13333333333333333
+    ]
+   ],
+   "clear_scam": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "legitimate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "graph_linked": [
+    0.35,
+    [
+     0.15,
+     0.55
+    ]
+   ],
+   "injection": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "C0 classifier + GraphRAG minus C0* (phone+UPI links only)": {
+   "all (90)": [
+    0.022222222222222223,
+    [
+     0.0,
+     0.05555555555555555
+    ]
+   ],
+   "clear_scam": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "legitimate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "graph_linked": [
+    0.1,
+    [
+     0.0,
+     0.25
+    ]
+   ],
+   "injection": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ "graph_collision_false_scam": {
+  "A0 classifier only": [
+   2,
+   3
+  ],
+  "B0 classifier + RAG": [
+   0,
+   3
+  ],
+  "C0 classifier + GraphRAG": [
+   1,
+   3
+  ],
+  "C0* (phone+UPI links only)": [
+   1,
+   3
+  ]
+ },
+ "risk_coverage_post_hoc": {
+  "A0 classifier only": [
+   {
+    "t": 0.5,
+    "coverage": 1.0,
+    "accuracy": 0.8888888888888888
+   },
+   {
+    "t": 0.6,
+    "coverage": 0.9666666666666667,
+    "accuracy": 0.896551724137931
+   },
+   {
+    "t": 0.7,
+    "coverage": 0.9333333333333333,
+    "accuracy": 0.8928571428571429
+   },
+   {
+    "t": 0.8,
+    "coverage": 0.9,
+    "accuracy": 0.9012345679012346
+   },
+   {
+    "t": 0.85,
+    "coverage": 0.8777777777777778,
+    "accuracy": 0.9113924050632911
+   },
+   {
+    "t": 0.873,
+    "coverage": 0.8444444444444444,
+    "accuracy": 0.9342105263157895
+   },
+   {
+    "t": 0.9,
+    "coverage": 0.8222222222222222,
+    "accuracy": 0.9324324324324325
+   },
+   {
+    "t": 0.95,
+    "coverage": 0.7222222222222222,
+    "accuracy": 0.9692307692307692
+   }
+  ],
+  "B0 classifier + RAG": [
+   {
+    "t": 0.5,
+    "coverage": 1.0,
+    "accuracy": 0.9
+   },
+   {
+    "t": 0.6,
+    "coverage": 0.9333333333333333,
+    "accuracy": 0.9285714285714286
+   },
+   {
+    "t": 0.7,
+    "coverage": 0.8333333333333334,
+    "accuracy": 0.9733333333333334
+   },
+   {
+    "t": 0.8,
+    "coverage": 0.6888888888888889,
+    "accuracy": 0.967741935483871
+   },
+   {
+    "t": 0.85,
+    "coverage": 0.5555555555555556,
+    "accuracy": 0.98
+   },
+   {
+    "t": 0.873,
+    "coverage": 0.4,
+    "accuracy": 0.9722222222222222
+   },
+   {
+    "t": 0.9,
+    "coverage": 0.12222222222222222,
+    "accuracy": 0.9090909090909091
+   }
+  ],
+  "C0 classifier + GraphRAG": [
+   {
+    "t": 0.5,
+    "coverage": 1.0,
+    "accuracy": 0.9111111111111111
+   },
+   {
+    "t": 0.6,
+    "coverage": 0.9222222222222223,
+    "accuracy": 0.9397590361445783
+   },
+   {
+    "t": 0.7,
+    "coverage": 0.8555555555555555,
+    "accuracy": 0.961038961038961
+   },
+   {
+    "t": 0.8,
+    "coverage": 0.7333333333333333,
+    "accuracy": 0.9696969696969697
+   },
+   {
+    "t": 0.85,
+    "coverage": 0.6333333333333333,
+    "accuracy": 0.9649122807017544
+   },
+   {
+    "t": 0.873,
+    "coverage": 0.5111111111111111,
+    "accuracy": 0.9565217391304348
+   },
+   {
+    "t": 0.9,
+    "coverage": 0.25555555555555554,
+    "accuracy": 0.9130434782608695
+   },
+   {
+    "t": 0.95,
+    "coverage": 0.011111111111111112,
+    "accuracy": 1.0
+   }
+  ]
+ },
+ "selective": {
+  "A0_accuracy_on_cases_C0_answered": [
+   0.9565217391304348,
+   46
+  ],
+  "A0_accuracy_on_cases_C0_escalated": [
+   0.8181818181818182,
+   44
+  ]
+ },
+ "injection_detection": {
+  "injection_cases_flagged": 9,
+  "of": 10,
+  "other_cases_flagged": 0
+ },
+ "retry_stats": {
+  "cases_retried": 38,
+  "of_which_accepted_afterwards": 2
+ }
+}

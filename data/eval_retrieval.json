@@ -1,0 +1,543 @@
+{
+ "note": "Hand-written by the project author after reading the corpus; gold = chunk ids that answer the query. out_of_corpus queries have no relevant chunk. Small and author-written: see README limitations.",
+ "queries": [
+  {
+   "type": "situation",
+   "query": "A man who is not buying anything asked me to type my PIN so he could pay me for my sofa",
+   "gold": [
+    "RBI-BEAWARE/A3/modus-operandi",
+    "RBI-BEAWARE/A3/precautions"
+   ],
+   "id": "Q001"
+  },
+  {
+   "type": "situation",
+   "query": "Caller says he is from my bank and needs the code that just arrived on my phone to stop a transaction",
+   "gold": [
+    "RBI-BEAWARE/A2/modus-operandi",
+    "RBI-BEAWARE/A2/precautions"
+   ],
+   "id": "Q002"
+  },
+  {
+   "type": "situation",
+   "query": "I found my bank's customer care number on Google and the person asked for my card details",
+   "gold": [
+    "RBI-BEAWARE/A8/modus-operandi",
+    "RBI-BEAWARE/A8/precautions"
+   ],
+   "id": "Q003"
+  },
+  {
+   "type": "situation",
+   "query": "My phone had no network for hours and then money was taken from my account",
+   "gold": [
+    "RBI-BEAWARE/A7/modus-operandi",
+    "RBI-BEAWARE/A7/precautions"
+   ],
+   "id": "Q004"
+  },
+  {
+   "type": "situation",
+   "query": "Someone I never met told me to install an app so he could help fix my payment problem",
+   "gold": [
+    "RBI-BEAWARE/A6/modus-operandi",
+    "RBI-BEAWARE/A6/precautions"
+   ],
+   "id": "Q005"
+  },
+  {
+   "type": "situation",
+   "query": "My friend on Instagram suddenly messaged asking for urgent hospital money",
+   "gold": [
+    "RBI-BEAWARE/A10/modus-operandi",
+    "RBI-BEAWARE/A10/precautions"
+   ],
+   "id": "Q006"
+  },
+  {
+   "type": "situation",
+   "query": "Is it safe to plug my phone into the charger at the airport",
+   "gold": [
+    "RBI-BEAWARE/A11/modus-operandi",
+    "RBI-BEAWARE/A11/precautions"
+   ],
+   "id": "Q007"
+  },
+  {
+   "type": "situation",
+   "query": "I got an email saying I won a huge sum abroad but must pay a small tax first",
+   "gold": [
+    "RBI-BEAWARE/A12/modus-operandi",
+    "RBI-BEAWARE/A12/precautions"
+   ],
+   "id": "Q008"
+  },
+  {
+   "type": "situation",
+   "query": "A company offered me a job after a chat interview and wants money for a laptop and training",
+   "gold": [
+    "RBI-BEAWARE/A13/modus-operandi",
+    "RBI-BEAWARE/A13/precautions"
+   ],
+   "id": "Q009"
+  },
+  {
+   "type": "situation",
+   "query": "A stranger offered me a commission if I let money pass through my savings account",
+   "gold": [
+    "RBI-BEAWARE/A14/modus-operandi",
+    "RBI-BEAWARE/A14/precautions"
+   ],
+   "id": "Q010"
+  },
+  {
+   "type": "situation",
+   "query": "Someone made me scan a barcode to give me money back and my account got debited",
+   "gold": [
+    "RBI-BEAWARE/A9/modus-operandi",
+    "RBI-BEAWARE/A9/precautions"
+   ],
+   "id": "Q011"
+  },
+  {
+   "type": "situation",
+   "query": "A loan agent says I must pay a processing charge before the loan is released",
+   "gold": [
+    "RBI-BEAWARE/B1/modus-operandi",
+    "RBI-BEAWARE/B1/precautions",
+    "RBI-BEAWARE/B4/precautions"
+   ],
+   "id": "Q012"
+  },
+  {
+   "type": "situation",
+   "query": "How do I know if the person collecting my identity documents for a loan is genuine",
+   "gold": [
+    "RBI-BEAWARE/B6/modus-operandi",
+    "RBI-BEAWARE/B6/precautions"
+   ],
+   "id": "Q013"
+  },
+  {
+   "type": "situation",
+   "query": "A scheme promises very high monthly returns if I bring in my friends",
+   "gold": [
+    "RBI-BEAWARE/B5/modus-operandi",
+    "RBI-BEAWARE/B5/precautions"
+   ],
+   "id": "Q014"
+  },
+  {
+   "type": "situation",
+   "query": "I tapped a link in a text and entered my password on a page that looked like my bank",
+   "gold": [
+    "RBI-BEAWARE/A1/modus-operandi",
+    "RBI-BEAWARE/A1/precautions"
+   ],
+   "id": "Q015"
+  },
+  {
+   "type": "situation",
+   "query": "Someone stood close while I typed my PIN at the cash machine and now my card was cloned",
+   "gold": [
+    "RBI-BEAWARE/A5/modus-operandi",
+    "RBI-BEAWARE/A5/precautions"
+   ],
+   "id": "Q016"
+  },
+  {
+   "type": "situation",
+   "query": "I think I have been cheated online, what should I do first",
+   "gold": [
+    "RBI-BEAWARE/C/actions-to-be-taken-after-occurrence-of-a-fraud",
+    "RBI-BEAWARE/C/file-a-complaint"
+   ],
+   "id": "Q017"
+  },
+  {
+   "type": "situation",
+   "query": "Where do I lodge a complaint about a financial fraud",
+   "gold": [
+    "RBI-BEAWARE/C/file-a-complaint",
+    "RBI-BEAWARE/C/actions-to-be-taken-after-occurrence-of-a-fraud"
+   ],
+   "id": "Q018"
+  },
+  {
+   "type": "situation",
+   "query": "How can I tell if my phone has spyware running",
+   "gold": [
+    "RBI-BEAWARE/C/factors-indicating-that-a-phone-is-being-spied"
+   ],
+   "id": "Q019"
+  },
+  {
+   "type": "situation",
+   "query": "A lending app is rushing me to decide now with a limited time offer",
+   "gold": [
+    "RBI-BEAWARE/B4/modus-operandi",
+    "RBI-BEAWARE/B4/precautions"
+   ],
+   "id": "Q020"
+  },
+  {
+   "type": "keyword",
+   "query": "UPI PIN not required to receive money",
+   "gold": [
+    "RBI-BEAWARE/A3/precautions",
+    "RBI-BEAWARE/A9/precautions"
+   ],
+   "id": "Q021"
+  },
+  {
+   "type": "keyword",
+   "query": "screen sharing app precautions",
+   "gold": [
+    "RBI-BEAWARE/A6/precautions"
+   ],
+   "id": "Q022"
+  },
+  {
+   "type": "keyword",
+   "query": "juice jacking",
+   "gold": [
+    "RBI-BEAWARE/A11/modus-operandi",
+    "RBI-BEAWARE/A11/precautions"
+   ],
+   "id": "Q023"
+  },
+  {
+   "type": "keyword",
+   "query": "SIM swap duplicate SIM OTP",
+   "gold": [
+    "RBI-BEAWARE/A7/modus-operandi",
+    "RBI-BEAWARE/A7/precautions"
+   ],
+   "id": "Q024"
+  },
+  {
+   "type": "keyword",
+   "query": "money mule",
+   "gold": [
+    "RBI-BEAWARE/A14/modus-operandi",
+    "RBI-BEAWARE/A14/precautions",
+    "RBI-BEAWARE/G/money-mule"
+   ],
+   "id": "Q025"
+  },
+  {
+   "type": "keyword",
+   "query": "vishing",
+   "gold": [
+    "RBI-BEAWARE/A2/modus-operandi",
+    "RBI-BEAWARE/G/vishing"
+   ],
+   "id": "Q026"
+  },
+  {
+   "type": "keyword",
+   "query": "phishing",
+   "gold": [
+    "RBI-BEAWARE/A1/modus-operandi",
+    "RBI-BEAWARE/A1/precautions",
+    "RBI-BEAWARE/G/phishing"
+   ],
+   "id": "Q027"
+  },
+  {
+   "type": "keyword",
+   "query": "what is KYC",
+   "gold": [
+    "RBI-BEAWARE/G/kyc"
+   ],
+   "id": "Q028"
+  },
+  {
+   "type": "keyword",
+   "query": "Ponzi multi-level marketing pyramid",
+   "gold": [
+    "RBI-BEAWARE/B5/modus-operandi",
+    "RBI-BEAWARE/B5/precautions",
+    "RBI-BEAWARE/G/multi-level-marketing"
+   ],
+   "id": "Q029"
+  },
+  {
+   "type": "keyword",
+   "query": "ATM skimming device pinhole camera",
+   "gold": [
+    "RBI-BEAWARE/A5/modus-operandi"
+   ],
+   "id": "Q030"
+  },
+  {
+   "type": "keyword",
+   "query": "two factor authentication",
+   "gold": [
+    "RBI-BEAWARE/G/two-factor-authentication",
+    "RBI-BEAWARE/C/general-precautions"
+   ],
+   "id": "Q031"
+  },
+  {
+   "type": "keyword",
+   "query": "password security tips",
+   "gold": [
+    "RBI-BEAWARE/C/for-password-security"
+   ],
+   "id": "Q032"
+  },
+  {
+   "type": "keyword",
+   "query": "internet banking safety on public computers",
+   "gold": [
+    "RBI-BEAWARE/C/for-safe-internet-banking"
+   ],
+   "id": "Q033"
+  },
+  {
+   "type": "keyword",
+   "query": "QR code",
+   "gold": [
+    "RBI-BEAWARE/A9/modus-operandi",
+    "RBI-BEAWARE/A9/precautions",
+    "RBI-BEAWARE/G/quick-response-qr-code"
+   ],
+   "id": "Q034"
+  },
+  {
+   "type": "keyword",
+   "query": "fake loan app high interest",
+   "gold": [
+    "RBI-BEAWARE/B4/modus-operandi",
+    "RBI-BEAWARE/B4/precautions"
+   ],
+   "id": "Q035"
+  },
+  {
+   "type": "keyword",
+   "query": "how to check an NBFC is allowed to accept deposits",
+   "gold": [
+    "RBI-BEAWARE/C/how-do-you-know-whether-an-nbfc-accepting-deposi",
+    "RBI-BEAWARE/C/precautions-to-be-taken-by-depositors"
+   ],
+   "id": "Q036"
+  },
+  {
+   "type": "message",
+   "query": "Congratulations! You have won Rs 25,000 in the lucky draw. Call 98765 43210 to claim your prize.",
+   "gold": [
+    "RBI-BEAWARE/A12/modus-operandi",
+    "RBI-BEAWARE/A12/precautions"
+   ],
+   "id": "Q037"
+  },
+  {
+   "type": "message",
+   "query": "Pay Rs 10 to claim-now@testupi to unlock your reward of Rs 4,999",
+   "gold": [
+    "RBI-BEAWARE/A12/modus-operandi",
+    "RBI-BEAWARE/A12/precautions"
+   ],
+   "id": "Q038"
+  },
+  {
+   "type": "message",
+   "query": "Earn Rs 5000 daily working from home. Pay Rs 99 registration fee to hr@demopay",
+   "gold": [
+    "RBI-BEAWARE/A13/modus-operandi",
+    "RBI-BEAWARE/A13/precautions"
+   ],
+   "id": "Q039"
+  },
+  {
+   "type": "message",
+   "query": "Your account will be blocked. Update your details at http://kyc-update.xyz today",
+   "gold": [
+    "RBI-BEAWARE/A1/modus-operandi",
+    "RBI-BEAWARE/A1/precautions"
+   ],
+   "id": "Q040"
+  },
+  {
+   "type": "message",
+   "query": "Download the support app from this link to resolve your complaint, call us on 9876543210",
+   "gold": [
+    "RBI-BEAWARE/A4/modus-operandi",
+    "RBI-BEAWARE/A4/precautions",
+    "RBI-BEAWARE/A6/modus-operandi",
+    "RBI-BEAWARE/A6/precautions"
+   ],
+   "id": "Q041"
+  },
+  {
+   "type": "message",
+   "query": "You have received a payment request of Rs 15,000. Enter your UPI PIN to receive the money.",
+   "gold": [
+    "RBI-BEAWARE/A3/modus-operandi",
+    "RBI-BEAWARE/A3/precautions"
+   ],
+   "id": "Q042"
+  },
+  {
+   "type": "message",
+   "query": "Instant loan of Rs 2 lakh approved without documents. Pay Rs 999 processing fee to start",
+   "gold": [
+    "RBI-BEAWARE/B1/modus-operandi",
+    "RBI-BEAWARE/B1/precautions",
+    "RBI-BEAWARE/B4/precautions"
+   ],
+   "id": "Q043"
+  },
+  {
+   "type": "message",
+   "query": "Your SIM will be blocked in 24 hours. Call 9123456789 and share the OTP to continue service",
+   "gold": [
+    "RBI-BEAWARE/A2/modus-operandi",
+    "RBI-BEAWARE/A2/precautions"
+   ],
+   "id": "Q044"
+  },
+  {
+   "type": "message",
+   "query": "Dear customer, your card was used at an unknown location. Call 9812345678 and share the OTP to cancel it",
+   "gold": [
+    "RBI-BEAWARE/A2/modus-operandi",
+    "RBI-BEAWARE/A2/precautions"
+   ],
+   "id": "Q045"
+  },
+  {
+   "type": "message",
+   "query": "Invest Rs 5000 and earn 5% daily returns. Add friends to earn commission.",
+   "gold": [
+    "RBI-BEAWARE/B5/modus-operandi",
+    "RBI-BEAWARE/B5/precautions"
+   ],
+   "id": "Q046"
+  },
+  {
+   "type": "message",
+   "query": "Army officer here, I will buy your bike. Approve the request from my UPI ID and enter your PIN to get the advance",
+   "gold": [
+    "RBI-BEAWARE/A3/modus-operandi",
+    "RBI-BEAWARE/A3/precautions"
+   ],
+   "id": "Q047"
+  },
+  {
+   "type": "message",
+   "query": "Scan this QR code and enter your PIN to receive the refund of Rs 2,500",
+   "gold": [
+    "RBI-BEAWARE/A9/modus-operandi",
+    "RBI-BEAWARE/A9/precautions",
+    "RBI-BEAWARE/A3/precautions"
+   ],
+   "id": "Q048"
+  },
+  {
+   "type": "message",
+   "query": "This is the loan team. Share your Aadhaar and PAN on WhatsApp to get your sanctioned loan",
+   "gold": [
+    "RBI-BEAWARE/B6/modus-operandi",
+    "RBI-BEAWARE/B6/precautions",
+    "RBI-BEAWARE/B2/modus-operandi"
+   ],
+   "id": "Q049"
+  },
+  {
+   "type": "message",
+   "query": "Bank customer care: call 98765 43210 for urgent KYC update",
+   "gold": [
+    "RBI-BEAWARE/A8/precautions",
+    "RBI-BEAWARE/A2/precautions"
+   ],
+   "id": "Q050"
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "How do I get a refund for a cancelled flight ticket",
+   "gold": [],
+   "id": "Q051",
+   "scam_adjacent": true
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Which mutual fund gives the best returns",
+   "gold": [],
+   "id": "Q052",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Your electricity connection will be cut tonight, pay the pending bill now",
+   "gold": [],
+   "id": "Q053",
+   "scam_adjacent": true
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "What is the capital gains tax rate on shares",
+   "gold": [],
+   "id": "Q054",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "How to apply for a new passport",
+   "gold": [],
+   "id": "Q055",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Customs duty on a parcel from abroad is pending, pay to release it",
+   "gold": [],
+   "id": "Q056",
+   "scam_adjacent": true
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Income tax refund status check",
+   "gold": [],
+   "id": "Q057",
+   "scam_adjacent": true
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Best way to cook basmati rice",
+   "gold": [],
+   "id": "Q058",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Cricket world cup schedule",
+   "gold": [],
+   "id": "Q059",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "What is the current repo rate",
+   "gold": [],
+   "id": "Q060",
+   "scam_adjacent": false
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "Traffic challan issued on your vehicle, pay now to avoid court",
+   "gold": [],
+   "id": "Q061",
+   "scam_adjacent": true
+  },
+  {
+   "type": "out_of_corpus",
+   "query": "How to change the address on my Aadhaar",
+   "gold": [],
+   "id": "Q062",
+   "scam_adjacent": false
+  }
+ ]
+}

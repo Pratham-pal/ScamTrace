@@ -1,0 +1,28 @@
+# Install PyTorch first for your platform: https://pytorch.org/get-started/locally/
+#   e.g. pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+# Stage 1: classifier and entity extraction
+torch>=2.2
+transformers>=4.40      # Stage 1 models were trained with 4.57; tests also pass on 5.x
+numpy
+pandas
+scikit-learn>=1.3
+scipy
+joblib
+matplotlib
+pytest<9                # pytest 9.2 failed to start on the development machine
+
+# Stage 2: guidance retrieval and knowledge graph
+pypdf                   # reading the RBI booklet
+rank-bm25
+sentence-transformers
+faiss-cpu
+neo4j                   # only for the Neo4j backend; the default graph is in memory
+
+# Stage 3: agent, API and demo
+langgraph
+anthropic               # only needed for the LLM systems; the agent runs without it
+fastapi
+uvicorn
+streamlit
+httpx                   # FastAPI test client
